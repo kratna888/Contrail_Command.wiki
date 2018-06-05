@@ -2,7 +2,7 @@ Welcome to the Contrail_Command wiki!
 
 Pre-Requisites - x86 server with Centos 7.4 as the base OS. 
 
-Step1: SCP the contrail-command image from gdrive to your server 
+Step1: SCP the contrail-command image from gdrive to your server - use build contrail-command-060218.tar
 
 ```
 https://drive.google.com/drive/folders/1zy27d-pxgO9M2NyWQ2Gbrz7zVSbQlfIO
