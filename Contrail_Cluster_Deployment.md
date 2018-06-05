@@ -53,6 +53,7 @@ If you have HA setup , this value will be automatically set to yes.
 select the openstack node 
 
 Step 5: Select the Compute Nodes
+
 Step 6: Select the Contrail Service Node 
 
 Step 7:  Verify the Summary of your cluster configuration and click provision . 
