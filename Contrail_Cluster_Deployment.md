@@ -26,15 +26,15 @@ Default vRouter Gateway = leave this empty
 Encap Priority = VXLAN, MPLSoUDP, MPLSoGRE
 ```
 
-Step 3: Check Advanced Options
+ Check Advanced Options
 
 ```
 CONTROL_NODES = This is the data interface of the contrail-controller
 ```
 
-Step 4: Select the contrail-control node 
+Step 3: Select the contrail-control node 
 
-Step 5: Select the orchestration node; check the advanced option 
+Step 4: Select the orchestration node; check the advanced option 
 
 ```
 Control & Data network internal VIP = Management Network Virtual IP address  <--- this is your internal VIP = external 
@@ -52,6 +52,7 @@ If you have HA setup , this value will be automatically set to yes.
 
 select the openstack node 
 
+Step 5: Select the Compute Nodes
 Step 6: Select the Contrail Service Node 
 
 Step 7:  Verify the Summary of your cluster configuration and click provision . 
