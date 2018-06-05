@@ -20,7 +20,7 @@ Step2: Create Cluster
 ```
 Container Register = 10.84.5.81:5000
 insecure = check this box 
-Contrail Version = ocata-5-0-82
+Contrail Version = ocata-5.0-82
 
 Default vRouter Gateway = leave this empty 
 Encap Priority = VXLAN, MPLSoUDP, MPLSoGRE
