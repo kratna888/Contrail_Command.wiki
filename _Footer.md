@@ -1,6 +1,12 @@
 Troubleshooting Notes
 ======================
 
+Issue 0: If you cannot log into the new UI - Contrail Command - https://<ip>:9091 then,
+
+```
+iptables -F 
+``` 
+
 Issue 1:  If you encounter - UNREACHABLE issues when you are provisioning the cluster 
 
 Step 1: Log into the Contrail Command Server 
