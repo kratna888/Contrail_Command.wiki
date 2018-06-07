@@ -62,4 +62,8 @@ provider_config:
     ssh_pwd: c0ntrail123
 ```
 
-Step 8 : Verify if the password you had provided here in this section - provider_config is correct for your target nodes. 
+Step 8 : Verify if the password you had provided here in this section - provider_config is correct for your target nodes.
+
+
+Issue 3:  If you loose connectivity to compute node or If the Ansible playbook fails due to network restart is failing ( service network restart ) 
+
