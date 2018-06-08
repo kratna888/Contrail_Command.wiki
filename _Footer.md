@@ -111,7 +111,9 @@ curl -i -k \
  }
 }' \
  "https://localhost:9091/keystone/v3/auth/tokens" ; echo
-User will need to create endpoints if contrail-command did not provision cluster.
+
+Create the following endpoints: 
+
 add following endpoint from infrastructure/cluster Advanced Options -> Endpoints
 
 name: keystone Public URL: http://<openstack-node>:5000
