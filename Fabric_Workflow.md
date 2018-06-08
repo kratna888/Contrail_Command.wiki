@@ -1,4 +1,37 @@
 Below are the steps to discover Data Center Fabric 
 
-Step 1:  Add two names spaces 
+Step 1:  Discover 
+
+Add two names spaces 
          a) IPV4 address family 
+         b) bgp-as 
+
+click on discover button , at the bottom of the UI , you will see a message notification when the discovery is complete. 
+
+Step 2: On-board 
+
+Select all the nodes and click on on-boarding 
+
+Once the boarding is complete , you will see the number of interfaces on the 4th column. A message notification will pop up at the bottom of the UI
+
+Step 3:  Configure 
+
+Select all the nodes and click on configure - provide time_zone = US/pacific 
+
+Step 4: role assignment 
+
+Select one node at a time and assign the role accordingly role = leaf , role = spine 
+
+Step 5: Add Servers 
+
+In the Servers menu - add physical servers .
+
+Step 6: Associate CSN to the leaf nodes 
+
+edit leaf nodes and associate the CSN node 
+
+Step 7: spawn the BMS instance 
+
+while creating the BMS instance - select existing server ( 3rd option ) 
+select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
+
