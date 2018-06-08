@@ -67,3 +67,65 @@ Step 8 : Verify if the password you had provided here in this section - provider
 
 Issue 3:  If you loose connectivity to compute node or If the Ansible playbook fails due to network restart is failing ( service network restart ) 
 
+
+Issue 4: if the cluster deployment completes however endpoints are not created , please follow the workaround.
+
+It failed since the keystone token had expired since the cluster deployment took longer than expected. 
+
+Step 1: Set the provisioning_state = CREATED  -  send a curl request to set the provisioning_state to CREATED.
+
+Sample curl request below. Please update cluster resource UUID and x-auth-token to yours
+
+curl --insecure -X PUT \
+  https://<command-container-ip>:9091/contrail-cluster/43f4388a-4d86-49fe-af0c-59e3c1bca451 \
+  -H 'Content-Type: application/json' \
+  -H 'x-auth-token: 3191f984-9738-49d8-ab78-3dc89c4b8209' \
+  -d '{
+    "contrail-cluster": {
+        "provisioning_state": "CREATED",
+        "uuid": "43f4388a-4d86-49fe-af0c-59e3c1bca451"
+    }
+}'
+To get the auth-token from the local keystone, use the following sample curl request.
+
+curl -i -k \
+ -H "Content-Type: application/json" \
+ -d '
+{ "auth": {
+   "identity": {
+     "methods": ["password"],
+     "password": {
+       "user": {
+         "name": "admin",
+         "domain": { "id": "default" },
+         "password": "contrail123"
+       }
+     }
+   },
+   "scope": {
+     "project": {
+       "name": "admin",
+       "domain": { "id": "default" }
+     }
+   }
+ }
+}' \
+ "https://localhost:9091/keystone/v3/auth/tokens" ; echo
+User will need to create endpoints if contrail-command did not provision cluster.
+add following endpoint from infrastructure/cluster Advanced Options -> Endpoints
+
+name: keystone Public URL: http://<openstack-node>:5000
+
+name: compute Public URL: http://<openstack-node>:8774
+
+name: baremetal Public URL: http://<openstack-node>:6385
+
+name: glance Public URL: http://<openstack-node>:9292
+
+name: swift Public URL: http://<openstack-node>:8080
+
+name: config Public URL: http://<contrail-config>:8082
+
+name: telemetry Public URL: http://<contrail-analytics>:8081
+
+name: nodejs Public URL: https://<contrail-webui>:8143
