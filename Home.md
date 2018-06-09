@@ -2,7 +2,7 @@ Welcome to the Contrail_Command wiki!
 
 Pre-Requisites - x86 server with Centos 7.4 as the base OS.
 
-![]()
+![](https://github.com/kratna888/OVS_Contrail/blob/master/5c10-Glacier_Latest1.pdf)
 
 https://github.com/kratna888/OVS_Contrail/blob/master/5c10-Glacier_Latest1.pdf 
 
