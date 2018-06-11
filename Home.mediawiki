@@ -2,7 +2,7 @@ Welcome to the Contrail_Command wiki!
 
 Pre-Requisites - x86 server with Centos 7.4 as the base OS.
 
-![Demo Topology](https://github.com/fashaikh7/Images/blob/master/K8-match-site-1.png)
+![](https://github.com/fashaikh7/Images/blob/master/K8-match-site-1.png)
 
  
 
