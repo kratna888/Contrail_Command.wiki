@@ -6,6 +6,17 @@ Pre-Requisites - x86 server with Centos 7.4 as the base OS.
 
 https://github.com/kratna888/OVS_Contrail/blob/master/5c10-Glacier_Latest1.pdf 
 
+
+Step 0 :  kernel upgrade 
+
+```
+wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862.3.2.el7.x86_64.rpm
+```
+
+``` 
+yum install kernel-3.10.0-862.3.2.el7.x86_64.rpm
+```
+
 Step1: SCP the contrail-command image from gdrive to your server - use build contrail-command-060218.tar
 
 ```
