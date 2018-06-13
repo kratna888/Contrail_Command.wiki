@@ -2,7 +2,7 @@
 
 Pre-Requisites - x86 server with Centos 7.4 as the base OS.
 
-Step 0 :  kernel upgrade 
+Step a :  kernel upgrade 
 
 ```
 wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862.3.2.el7.x86_64.rpm
@@ -11,6 +11,9 @@ wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862
 ``` 
 yum install kernel-3.10.0-862.3.2.el7.x86_64.rpm
 ```
+
+Step b: Ping Test. From each nodes, ping every remote nodes via mgmt interface as well as data interface. 
+
 
 Step1: SCP the contrail-command image from gdrive to your server - use build contrail-command-060218.tar
 
