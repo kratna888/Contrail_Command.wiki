@@ -22,6 +22,7 @@ click on discover button , at the bottom of the UI , you will see a message noti
 
 Step 2: On-board 
 
+![]()
 Select all the nodes and click on on-boarding 
 
 Once the boarding is complete , you will see the number of interfaces on the 4th column. A message notification will pop up at the bottom of the UI
