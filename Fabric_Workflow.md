@@ -1,12 +1,18 @@
 Below are the steps to discover Data Center Fabric 
 
+Step 0: Goto Fabric Menu 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Fabric1.png)
+
 Step 1:  Discover 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric.png)
 
 Add two names spaces 
          a) IPV4 address family 
          b) bgp-as 
 
 click on discover button , at the bottom of the UI , you will see a message notification when the discovery is complete. 
+
 
 Step 2: On-board 
 
@@ -34,4 +40,3 @@ Step 7: spawn the BMS instance
 
 while creating the BMS instance - select existing server ( 3rd option ) 
 select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
-
