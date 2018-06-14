@@ -4,12 +4,18 @@ Step 0: Goto Fabric Menu
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Fabric1.png)
 
-Step 1:  Discover 
+Step 1:  Create Fabric , Namespace , add Credentials 
+
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric.png)
 
 Add two names spaces 
          a) IPV4 address family 
          b) bgp-as 
+
+
+Step 3: Discover 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/NameSpace.png)
 
 click on discover button , at the bottom of the UI , you will see a message notification when the discovery is complete. 
 
