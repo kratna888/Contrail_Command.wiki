@@ -7,6 +7,20 @@ Issue 0: If you cannot log into the new UI - Contrail Command - https://<ip>:909
 iptables -F 
 ``` 
 
+Compute Nodes 
+
+The compute nodes needs to have  kernel version of = kernel-3.10.0-862.3.2.el7.x86_64  
+
+```
+wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862.3.2.el7.x86_64.rpm
+```
+
+``` 
+yum install kernel-3.10.0-862.3.2.el7.x86_64.rpm
+```
+
+Step b: Ping Test. From each nodes, ping every remote nodes via mgmt interface as well as data interface. 
+
 Issue 0+ : If you cannot launch the new UI after the cluster deployment is complete, 
 
 Check the NTP sync. 
