@@ -1,23 +1,14 @@
 #Welcome to the Contrail_Command wiki!
 
-Pre-Requisites - x86 server with Centos 7.4 as the base OS.
+Pre-Requisites
 
-Step a :  kernel upgrade 
+We recommend installing Contrail Command in an x86 server with Centos 7.4 as the baseOS. 
 
-```
-wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862.3.2.el7.x86_64.rpm
-```
-
-``` 
-yum install kernel-3.10.0-862.3.2.el7.x86_64.rpm
-```
-
-Step b: Ping Test. From each nodes, ping every remote nodes via mgmt interface as well as data interface. 
-
+Step a :  x86 server with Centos 7.4 as the base OS.
 
 Deployment Steps Begins:
 
-Step1: SCP the contrail-command image from gdrive to your server - use build contrail-command-060218.tar
+Step1: SCP the contrail-command image from the below mentioned gdrive to your server - use build contrail-command-060218.tar
 
 ```
 https://drive.google.com/drive/folders/1zy27d-pxgO9M2NyWQ2Gbrz7zVSbQlfIO
@@ -29,7 +20,7 @@ Step 2: On your Server install the below mentioned packages - peel, python-pip, 
 yum -y install epel-release git ansible python-pip
 ```
 
-Step 3: 
+Step 3: git clone the contrail-command-deployer
 
 ```
 git clone https://github.com/Juniper/contrail-command-deployer.git
