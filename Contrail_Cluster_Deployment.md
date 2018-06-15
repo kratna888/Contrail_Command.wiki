@@ -24,7 +24,8 @@ Step1: Add Physical Servers
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Add_Servers.png)
 
-You can use Bulk Import ( csv) file . Sample csv file for physical servers is 
+Use Bulk Import option for large deployments - Bulk Import option takes a csv file input. Sample csv file for physical servers is provided below:
+
 ```
 Workload Type,HostName,Management IP,Disk Partition,Network Interface,MAC address,IPMI Driver,IPMI Address,IPMI UserName,IPMI Password,Memory mb,CPU's,CPU Arch,Local gb,Capabilities,Number of Network Interfaces,Interface Name,Interface MAC Address,Interface IP,Enable PXE,Interface Name,Interface MAC Address,Interface IP,Enable PXE
 
@@ -39,7 +40,6 @@ physical,5c10s11,10.87.74.70,,eno1,,,,,,,,,,,2,eno1,,10.87.74.70,,ens1f1,,10.1.0
 physical,5c10s12,10.87.74.71,,eno1,,,,,,,,,,,2,eno1,,10.87.74.71,,ens1f0,,10.1.0.66,
 ```
 
-
 Step2: Create Cluster 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_Cluster.png)
@@ -50,6 +50,7 @@ insecure = check this box
 Contrail Version = ocata-5.0-82
 
 Default vRouter Gateway = leave this empty 
+
 Encap Priority = VXLAN, MPLSoUDP, MPLSoGRE
 ```
 
