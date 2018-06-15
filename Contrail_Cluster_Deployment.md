@@ -41,6 +41,9 @@ physical,5c10s12,10.87.74.71,,eno1,,,,,,,,,,,2,eno1,,10.87.74.71,,ens1f0,,10.1.0
 
 
 Step2: Create Cluster 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_Cluster.png)
+
 ```
 Container Register = 10.84.5.81:5000
 insecure = check this box 
