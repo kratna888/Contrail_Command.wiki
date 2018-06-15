@@ -1,8 +1,8 @@
 #Welcome to Contrail Cloud Deployment Guide !
 
-Below are a list of prerequisites that needs to be taken care of prior to the deployment 
+Below is a list of prerequisites that needs to be taken care of prior to the deployment 
 
-Step a) Compute node kernel version = kernel-3.10.0-862.3.2.el7.x86_64
+Step a) Compute node kernel version = kernel-3.10.0-862.3.2.el7.x86_64; if not, then kernel upgrade is required. Below are the steps to upgrade the kernel. 
 
 ```
 wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862.3.2.el7.x86_64.rpm
@@ -13,9 +13,16 @@ yum install kernel-3.10.0-862.3.2.el7.x86_64.rpm
 
 Reboot the compute node 
 
+Verify kernel version 
+
+```
+uname -r
+```
+
 Step b: Ping Test. 
 
 From each nodes, ping every remote node via mgmt interface as well as data interface. 
+
 
 Cluster Deployment Steps 
 ========================
