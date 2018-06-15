@@ -1,4 +1,4 @@
-****#Welcome to Contrail Cloud Deployment Guide !
+#Welcome to Contrail Cloud Deployment Guide !
 
 Below are a list of prerequisites that needs to be taken care of prior to the deployment 
 
@@ -62,6 +62,8 @@ CONTROL_NODES = This is the data interface of the contrail-controller
 
 Step 3: Select the contrail-control node 
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Select_Controller_Node.png)
+
 Step 4: Select the orchestration node; check the advanced option 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Orchestration.png)
@@ -84,5 +86,8 @@ select the openstack node
 Step 5: Select the Compute Nodes
 
 Step 6: Select the Contrail Service Node 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/CSN.png)
+
 
 Step 7:  Verify the Summary of your cluster configuration and click provision . 
