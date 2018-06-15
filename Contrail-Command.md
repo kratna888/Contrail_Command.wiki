@@ -4,9 +4,7 @@ Pre-Requisites
 
 We recommend installing Contrail Command in an x86 server with Centos 7.4 as the baseOS. 
 
-Step a :  x86 server with Centos 7.4 as the base OS.
-
-Deployment Steps Begins:
+Deployment Steps : 
 
 Step1: SCP the contrail-command image from the below mentioned gdrive to your server - use build contrail-command-060218.tar
 
@@ -37,3 +35,7 @@ Step 5: Run the Playbook to deploy the contrail-command server
 ```
 ansible-playbook playbooks/deploy.yml
 ```
+
+step 6: Log into Contrail-Command 
+
+https://<IP>9091 
