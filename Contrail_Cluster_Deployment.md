@@ -64,6 +64,7 @@ Step 3: Select the contrail-control node
 
 Step 4: Select the orchestration node; check the advanced option 
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Orchestration.png)
 ```
 Control & Data network internal VIP = Management Network Virtual IP address  <--- this is your internal VIP = external 
 ```
