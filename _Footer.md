@@ -14,7 +14,6 @@ The compute nodes needs to have  kernel version of = kernel-3.10.0-862.3.2.el7.x
 ```
 wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862.3.2.el7.x86_64.rpm
 ```
-
 ``` 
 yum install kernel-3.10.0-862.3.2.el7.x86_64.rpm
 ```
