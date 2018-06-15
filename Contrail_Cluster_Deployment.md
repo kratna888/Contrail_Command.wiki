@@ -2,18 +2,23 @@
 
 Below is a list of prerequisites that needs to be taken care of prior to the deployment 
 
-Step a) Compute node kernel version = kernel-3.10.0-862.3.2.el7.x86_64; if not, then kernel upgrade is required. Below are the steps to upgrade the kernel. 
+Step a) Compute node kernel version should be - kernel-3.10.0-862.3.2.el7.x86_64; Else kernel upgrade is required. Below are the steps to upgrade the kernel. 
 
+Step a1) Download the rpm package 
 ```
 wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862.3.2.el7.x86_64.rpm
 ```
+
+Step a2) Install kernel 
 ``` 
 yum install kernel-3.10.0-862.3.2.el7.x86_64.rpm
 ```
 
+Step a3) reboot the node 
+
 Reboot the compute node 
 
-Verify kernel version 
+Step a4) Verify kernel version 
 
 ```
 uname -r
