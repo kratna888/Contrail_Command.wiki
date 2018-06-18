@@ -32,6 +32,10 @@ From each nodes, ping every remote node via mgmt interface as well as data inter
 Cluster Deployment Steps 
 ========================
 
+Demo Cluster Topology 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Screen%20Shot%202018-06-12%20at%209.31.11%20PM.png)
+
 Step1: Add Physical Servers 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Add_Servers.png)
