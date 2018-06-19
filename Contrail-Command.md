@@ -1,4 +1,4 @@
-#Welcome to the Contrail_Command wiki!
+# Welcome to the Contrail_Command wiki!
 
 Resource : A VM or Physical Server with 8 vCPU, 64G RAM, 300G disk.  The / should have 256G 
 Pre-Requisites
@@ -13,7 +13,7 @@ Step1: SCP the contrail-command image from the below mentioned gdrive to your se
 https://drive.google.com/drive/folders/1zy27d-pxgO9M2NyWQ2Gbrz7zVSbQlfIO
 ```
 
-Step 2: On your Server install the below mentioned packages - peel, python-pip, git, ansible, 
+Step 2: On your Server install the below mentioned packages - epel, python-pip, git, ansible, 
 
 ```
 yum -y install epel-release git ansible python-pip
@@ -39,7 +39,10 @@ ansible-playbook playbooks/deploy.yml
 
 step 6: Log into Contrail-Command 
 
-https://<IP>9091 
+https:// < IP > : 9091 
+
+default login: admin
+password: contrail123
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Contrail-Command.png)
 
