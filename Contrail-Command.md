@@ -1,4 +1,4 @@
-# Welcome to the Contrail_Command wiki!
+# Welcome to the Contrail Command install wiki!
 
 Resource : A VM or Physical Server with 8 vCPU, 64G RAM, 300G disk.  The / should have 256G 
 Pre-Requisites
