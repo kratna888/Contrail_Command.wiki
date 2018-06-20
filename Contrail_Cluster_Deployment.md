@@ -208,6 +208,26 @@ curl -i -k \
 
 If you cannot log into UI, delete the keystone endpoint from sql database 
 
+Logging into sql 
+
+Step 1 : log into the contrail_mysql 
+
+Step 2: 
+
+```
+root@demo-server-11:/# mysql -uroot -pcontrail123
+```
+```
+
+```
+use contrail_test;
+```
+```
+select * from contrail_cluster;
+```
+```
+select * from endpoint;
+```
 delete from endpoint where name='keystone';
 Above will delete keystone endpoint
 Which will let us login to UI using local keystone
