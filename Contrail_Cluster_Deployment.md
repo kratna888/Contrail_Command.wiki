@@ -54,6 +54,7 @@ Step C: NTP should be running on all servers and it should be synced .
 
 ```
 ntpstat
+
 synchronised to NTP server (10.84.5.100) at stratum 3 
    time correct to within 106 ms
    polling server every 128 s
