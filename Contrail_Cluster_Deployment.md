@@ -221,18 +221,18 @@ root@demo-server-11:/# mysql -uroot -pcontrail123
 
 ```
 use contrail_test;
-```
-```
+
 select * from contrail_cluster;
-```
-```
+
 select * from endpoint;
 ```
+
+```
 delete from endpoint where name='keystone';
-Above will delete keystone endpoint
-Which will let us login to UI using local keystone
-Then edit all other endpoints via ui
-Then finally add the keystone endpoint as well Via ui
+```
+
+Above will delete keystone endpoint; Which will let the user login to UI using local keystone
+Then edit all other endpoints via ui (infrastructure/cluster Advanced Options -> Endpoints) ;  Then finally add the keystone endpoint as well Via ui
 
 
 ### Log into Contrail-Command UI 
