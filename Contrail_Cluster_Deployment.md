@@ -214,18 +214,18 @@ curl -i -k \
 User will need to create endpoints if contrail-command did not provision cluster.
 add following endpoint from infrastructure/cluster Advanced Options -> Endpoints
 
-name: keystone Public URL: http://<openstack-node>:5000  <-- VIP IP
+name: keystone Public URL: http://<openstack-node>:5000   <-- VIP IP
 
-name: compute Public URL: http://<openstack-node>:8774
+name: compute Public URL: http://<openstack-node>:8774    
 
-name: baremetal Public URL: http://<openstack-node>:6385
+name: baremetal Public URL: http://<openstack-node>:6385  <-- VIP IP 
 
-name: glance Public URL: http://<openstack-node>:9292
+name: glance Public URL: http://<openstack-node>:9292     <-- VIP IP 
 
-name: swift Public URL: http://<openstack-node>:8080
+name: swift Public URL: http://<openstack-node>:8080      <-- VIP IP 
 
-name: config Public URL: http://<contrail-config>:8082
+name: config Public URL: http://<contrail-config>:8082   <-- Contrail-Controller IP
 
-name: telemetry Public URL: http://<contrail-analytics>:8081
+name: telemetry Public URL: http://<contrail-analytics>:8081  <-- Contrail-Controller IP
 
-name: nodejs Public URL: https://<contrail-webui>:8143
+name: nodejs Public URL: https://<contrail-webui>:8143   <-- Contrail-Controller IP
