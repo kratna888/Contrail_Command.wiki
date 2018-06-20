@@ -1,4 +1,6 @@
 Steps to patch:
+
+Login to the Control node of the cluster.
  
 Get into the docker :      docker exec -it config_api_1 bash
  
