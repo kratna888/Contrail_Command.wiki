@@ -206,6 +206,15 @@ curl -i -k \
  "https://localhost:9091/keystone/v3/auth/tokens" ; echo
 ```
 
+If you cannot log into UI, delete the keystone endpoint from sql database 
+
+delete from endpoint where name='keystone';
+Above will delete keystone endpoint
+Which will let us login to UI using local keystone
+Then edit all other endpoints via ui
+Then finally add the keystone endpoint as well Via ui
+
+
 ### Log into Contrail-Command UI 
 
 ### infrastructure/cluster Advanced Options -> Endpoints
