@@ -1,5 +1,7 @@
 Below are the steps to discover Data Center Fabric 
 
+**Note:** During early field trials, it is advised to use the Chrome browser for the operations below. 
+
 Step 0: Goto Fabric Menu 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Fabric1.png)
