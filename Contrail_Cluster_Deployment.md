@@ -53,7 +53,10 @@ In addition, Contrail-Command server should be able to ping all the nodes in the
 Step C: NTP should be running on all servers and it should be synced .
 
 ```
-ntpq - p
+ntpq -p
+     remote           refid      st t when poll reach   delay   offset  jitter
+==============================================================================
+ puppet          66.129.255.62    2 u    -   64    1    0.334  -3897.0   0.128
 ```
 
 
