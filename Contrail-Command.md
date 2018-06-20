@@ -13,10 +13,11 @@ Step1: SCP the contrail-command image from the below mentioned gdrive to your se
 https://drive.google.com/drive/folders/1zy27d-pxgO9M2NyWQ2Gbrz7zVSbQlfIO
 ```
 
-Step 2: On your Server install the below mentioned packages - epel, python-pip, git, ansible, 
+Step 2: On your Server install the below mentioned packages - epel, python-pip, git, ansible.  python-pip MUST be installed after epee-release is installed when using CentOS7.
 
 ```
-yum -y install epel-release git ansible python-pip
+yum -y install epel-release git ansible
+yum -y install python-pip
 ```
 
 Step 3: git clone the contrail-command-deployer
