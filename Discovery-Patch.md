@@ -10,4 +10,4 @@ Main.yml :   /opt/contrail/fabric_ansible_playbooks/roles/fabric_namespace_read/
  
 Device_info.py :  /opt/contrail/fabric_ansible_playbooks/library/device_info.py
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/main.yml)
+main.yml -->  https://github.com/kratna888/OVS_Contrail/blob/master/main.yml
