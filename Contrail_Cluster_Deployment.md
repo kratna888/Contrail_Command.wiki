@@ -222,7 +222,7 @@ VIP IP = 10.87.74.110
 
 CONTRAIL-CONTROLLER IP = 10.87.74.69 
 
-name: keystone Public URL: http://(10.87.74.110):5000   <-- VIP IP
+name: keystone Public URL: http://10.87.74.110:5000  <-- VIP IP
 
 name: compute Public URL: http://10.87.74.110:8774    
 
