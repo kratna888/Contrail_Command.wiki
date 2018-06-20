@@ -26,11 +26,11 @@ uname -r
 
 Step b: Ping Test. 
 
-From each nodes ( of the clusters - Contrail-Controller Node, Openstack Node, Compute Node, CSN Node) , ping every remote node via mgmt interface as well as data interface. 
+From each node of the clusters ( Contrail-Controller Node, Openstack Node, Compute Node, CSN Node) , ping every other node via mgmt interface as well as data interface. 
 
 For instance: 
 
-1. Ping from Contrail-Controller to OpenStack Node via mgmt and via data interface. These two ping should succeed. Likewise, Ping from Contrail-Controller to Compute, CSN Nodes via mgmt & data interface should succeed. 
+1. Ping from Contrail-Controller to OpenStack Node via mgmt & data interface. These two ping should succeed. Likewise, Ping from Contrail-Controller to Compute, CSN Nodes via mgmt & data interface should succeed. 
 
 2. Ping from OpenStack Node to Compute Node and CSN Node via mgmt and data interface should succeed. 
 
