@@ -222,18 +222,18 @@ VIP IP = 10.87.74.110
 
 CONTRAIL-CONTROLLER IP = 10.87.74.69 
 
-name: keystone Public URL: http://<openstack-node>:5000   <-- VIP IP
+name: keystone Public URL: http://10.87.74.110:5000   <-- VIP IP
 
-name: compute Public URL: http://<openstack-node>:8774    
+name: compute Public URL: http://10.87.74.110:8774    
 
-name: baremetal Public URL: http://<openstack-node>:6385  <-- VIP IP 
+name: baremetal Public URL: http://10.87.74.110:6385  <-- VIP IP 
 
-name: glance Public URL: http://<openstack-node>:9292     <-- VIP IP 
+name: glance Public URL: http://10.87.74.110:9292     <-- VIP IP 
 
-name: swift Public URL: http://<openstack-node>:8080      <-- VIP IP 
+name: swift Public URL: http://10.87.74.110:8080      <-- VIP IP 
 
-name: config Public URL: http://<contrail-config>:8082   <-- Contrail-Controller IP
+name: config Public URL: http://10.87.74.69:8082   <-- Contrail-Controller IP
 
-name: telemetry Public URL: http://<contrail-analytics>:8081  <-- Contrail-Controller IP
+name: telemetry Public URL: http://10.87.74.69:8081  <-- Contrail-Controller IP
 
-name: nodejs Public URL: https://<contrail-webui>:8143   <-- Contrail-Controller IP
+name: nodejs Public URL: https://10.87.74.69:8143   <-- Contrail-Controller IP
