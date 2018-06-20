@@ -163,4 +163,7 @@ root@demo-server-11:/# mysql -uroot -pcontrail123
 
 
 delete from endpoint where name='keystone';
+
+
+
 ==============================================
