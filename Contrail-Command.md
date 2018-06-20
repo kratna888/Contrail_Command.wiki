@@ -7,7 +7,7 @@ We recommend installing Contrail Command in an x86 server with Centos 7.4 as the
 
 Deployment Steps : 
 
-Step1: SCP the contrail-command image from the below mentioned gdrive to your server - use build contrail-command-060218.tar
+Step1: SCP the contrail-command image from the below mentioned gdrive to your server - use build contrail-command-061418.tar
 
 ```
 https://drive.google.com/drive/folders/1zy27d-pxgO9M2NyWQ2Gbrz7zVSbQlfIO
