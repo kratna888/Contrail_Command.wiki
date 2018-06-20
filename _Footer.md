@@ -148,3 +148,15 @@ name: config Public URL: http://<contrail-config>:8082
 name: telemetry Public URL: http://<contrail-analytics>:8081
 
 name: nodejs Public URL: https://<contrail-webui>:8143
+
+
+
+Logging into sql 
+
+Step 1 : log into the contrail_mysql 
+
+Step 2: 
+
+```
+root@demo-server-11:/# mysql -uroot -pcontrail123
+```
