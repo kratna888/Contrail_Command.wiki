@@ -8,6 +8,16 @@ Welcome !
 
 4. Current Patches 
 
+https://github.com/kratna888/Contrail_Command/wiki/Discovery-Patch
+
 5. Sample Underlay Configurations 
 
+https://github.com/kratna888/Contrail_Command/wiki/LEAF-NODE1-CONFIG---5c10-qfx4
+
+https://github.com/kratna888/Contrail_Command/wiki/LEAF-NODE2-CONFIG-5C10-QFX5
+
+https://github.com/kratna888/Contrail_Command/wiki/LEAF-NODE3-CONFIG-5C10-QFX7
+
 6. Routes that are needed in the Cluster Nodes ( Physical Servers ) 
+
+https://github.com/kratna888/Contrail_Command/wiki/Static-Route-On-Servers
