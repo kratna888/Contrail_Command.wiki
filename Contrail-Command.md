@@ -25,7 +25,7 @@ Step 3: git clone the contrail-command-deployer
 git clone https://github.com/Juniper/contrail-command-deployer.git
 ```
 
-Step 4: Goto the directory contrail-command-deployer and update the contrail-command image location that is specified in the file is in config/command_server.yml
+Step 4: Goto the directory contrail-command-deployer and update the contrail-command image location that is specified in the file config/command_server.yml
 
 ```
 cd contrail-command-deployer
