@@ -11,8 +11,8 @@ Step 1:  Create Fabric , Namespace , add Credentials
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric.png)
 
 Add two names spaces 
-1. IPV4 address family (e.g. ns-ipv4 )
-1. bgp-as (e.g. ns-asn)
+1. IPV4 address family (e.g. ns-ipv4 ) with a tag=CIDR
+1. bgp-as (e.g. ns-asn) with a tag=ASN
 
 Note: the IPv4 ns is the management subnet that Command will use to discover the fabric devices. The ASN is the overlay ASN which will be used to build the overlay.
 
