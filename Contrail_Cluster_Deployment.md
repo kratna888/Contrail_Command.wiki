@@ -155,6 +155,18 @@ Workarounds:
 In-case the contrail-ansible-deployer fail to provision cluster the setup wizard will remain in provisioning stage waiting for the provisioning_state to change. In order to proceed further, after successful cluster provision, user has to manually send a curl request to set the provisioning_state to CREATED.
 Sample curl request below. Please update cluster resource UUID and x-auth-token to yours
 
+How to find the Cluster UUID ?
+
+```
+[root@demo-server]# pwd
+/var/tmp/contrail_cluster
+[root@demo-server]# ls
+23b27a45-c61c-46e3-aa61-858c56929c39  config
+[root@demo-server]#
+UUID = 23b27a45-c61c-46e3-aa61-858c56929c39
+```
+
+
 curl --insecure -X PUT \
   https://<command-container-ip>:9091/contrail-cluster/43f4388a-4d86-49fe-af0c-59e3c1bca451 \
   -H 'Content-Type: application/json' \
