@@ -26,7 +26,14 @@ uname -r
 
 Step b: Ping Test. 
 
-From each node of the clusters ( Contrail-Controller Node, Openstack Node, Compute Node, CSN Node) , ping every other node via mgmt interface as well as data interface. 
+There are various roles in a Cluster Deployment:
+ 
+a) Contrail-Controller Node
+b) OpenStack Node
+c) Contrail Services Node
+d) Compute Node
+
+All Servers used as Contrail-Controller Node, Openstack Node, Compute Node, CSN Node in the cluster should be able to ping each other via mgmt interface as well as data interface. 
 
 For instance: 
 
