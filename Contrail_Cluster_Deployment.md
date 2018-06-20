@@ -210,13 +210,12 @@ If you cannot log into UI, delete the keystone endpoint from sql database
 
 Logging into sql 
 
-Step 1 : log into the contrail_mysql 
+Step 1 : log into the contrail_mysql docker 
 
-Step 2: 
+Step 2: log into the sql database 
 
 ```
 root@demo-server-11:/# mysql -uroot -pcontrail123
-```
 ```
 
 ```
@@ -231,8 +230,11 @@ select * from endpoint;
 delete from endpoint where name='keystone';
 ```
 
-Above will delete keystone endpoint; Which will let the user login to UI using local keystone
-Then edit all other endpoints via ui (infrastructure/cluster Advanced Options -> Endpoints) ;  Then finally add the keystone endpoint as well Via ui
+Above command will delete keystone endpoint, which will let the user login to UI using local keystone.
+
+Then edit all other endpoints via ui (infrastructure/cluster Advanced Options -> Endpoints) .
+
+Finally add the keystone endpoint as well via UI
 
 
 ### Log into Contrail-Command UI 
