@@ -5,3 +5,9 @@ Welcome !
 2.  Contrail-Command-Deployment guide - https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment
 
 3. Fabric workflow is at -  https://github.com/kratna888/Contrail_Command/wiki/Fabric_Workflow
+
+4. Current Patches 
+
+5. Sample Underlay Configurations 
+
+6. Routes that are needed in the Cluster Nodes ( Physical Servers ) 
