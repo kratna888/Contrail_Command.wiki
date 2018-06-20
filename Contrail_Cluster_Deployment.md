@@ -268,3 +268,9 @@ name: config Public URL: http://10.87.74.69:8082   <-- Contrail-Controller IP
 name: telemetry Public URL: http://10.87.74.69:8081  <-- Contrail-Controller IP
 
 name: nodejs Public URL: https://10.87.74.69:8143   <-- Contrail-Controller IP
+
+
+Workaround 2 :  For bug https://bugs.launchpad.net/juniperopenstack/+bug/1775129
+
+restart the container - contrail_command
+
