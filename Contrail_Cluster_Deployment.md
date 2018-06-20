@@ -63,7 +63,9 @@ Step1: Add Physical Servers
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Add_Servers.png)
 
-Use Bulk Import option for large deployments - Bulk Import option takes a csv file input. Sample csv file for physical servers is provided below:
+Use Bulk Import option for large deployments - Bulk Import option takes a csv file input. Sample csv file for physical servers is provided below. You must have the "header" line as the first line in the csv file.  You need to change the IP address and interface names to match each Contrail cluster node's setting.
+
+NOTE: the demo topology above only has 1 Compute node, 5c10s12, but the below example shows 2 Compute nodes. Again this is just an example of a csv file and this happens to be for a deployment that has 2 Compute nodes. 
 
 ```
 Workload Type,HostName,Management IP,Disk Partition,Network Interface,MAC address,IPMI Driver,IPMI Address,IPMI UserName,IPMI Password,Memory mb,CPU's,CPU Arch,Local gb,Capabilities,Number of Network Interfaces,Interface Name,Interface MAC Address,Interface IP,Enable PXE,Interface Name,Interface MAC Address,Interface IP,Enable PXE
