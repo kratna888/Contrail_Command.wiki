@@ -50,7 +50,7 @@ For instance:
 In addition, Contrail-Command server should be able to ping all the nodes in the cluster ( Contrail-Controller, OpenStack Node, Compute Node, CSN Node ) via mgmt interfaces. 
 
 
-Step : NTP should be running on all servers and it should be synced .
+Step C: NTP should be running on all servers and it should be synced .
 
 ```
 ntpq - p
