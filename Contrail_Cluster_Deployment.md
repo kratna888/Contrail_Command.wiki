@@ -214,6 +214,11 @@ curl -i -k \
 User will need to create endpoints if contrail-command did not provision cluster.
 add following endpoint from infrastructure/cluster Advanced Options -> Endpoints
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/endPoints.png) 
+
+VIP IP = 10.87.74.110
+CONTRAIL-CONTROLLER IP = 10.87.74.69 
+
 name: keystone Public URL: http://<openstack-node>:5000   <-- VIP IP
 
 name: compute Public URL: http://<openstack-node>:8774    
