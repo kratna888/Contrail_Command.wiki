@@ -166,7 +166,7 @@ How to find the Cluster UUID ?
 UUID = 23b27a45-c61c-46e3-aa61-858c56929c39
 ```
 
-
+```
 curl --insecure -X PUT \
   https://<command-container-ip>:9091/contrail-cluster/43f4388a-4d86-49fe-af0c-59e3c1bca451 \
   -H 'Content-Type: application/json' \
@@ -177,8 +177,10 @@ curl --insecure -X PUT \
         "uuid": "43f4388a-4d86-49fe-af0c-59e3c1bca451"
     }
 }'
+```
 To get the auth-token from the local keystone, use the following sample curl request.
 
+```
 curl -i -k \
  -H "Content-Type: application/json" \
  -d '
@@ -202,6 +204,8 @@ curl -i -k \
  }
 }' \
  "https://localhost:9091/keystone/v3/auth/tokens" ; echo
+```
+
 User will need to create endpoints if contrail-command did not provision cluster.
 add following endpoint from infrastructure/cluster Advanced Options -> Endpoints
 
