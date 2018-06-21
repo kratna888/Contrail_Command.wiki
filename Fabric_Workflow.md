@@ -53,15 +53,18 @@ Step 4: role assignment
 
 Select one node at a time and assign the role accordingly role = leaf , role = spine 
 
-Step 5: Service Node Assignment 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/CSN_NODE_ASSIGNMENT.png)
+Step 5: Create VN 
+
+https://github.com/kratna888/OVS_Contrail/blob/master/Create_VN.png
 
 Step 6: Add Servers 
 
 In the Servers menu - add physical servers .
 
 Step 7: Associate CSN to the leaf nodes 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/CSN_NODE_ASSIGNMENT.png)
 
 edit leaf nodes and associate the CSN node 
 
