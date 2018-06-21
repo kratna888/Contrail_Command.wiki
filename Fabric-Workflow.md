@@ -1,6 +1,6 @@
-Below are the steps to discover Data Center Fabric 
+# Discovering the Data Center Fabric
 
-**Note:** During early field trials, it is advised to use the Chrome browser for the operations below. 
+**Note:** During early field trials, it is advised to use the Chrome browser for the operations below. If using Chrome on a Mac, the window may need to be resized to display the full UI (if you don't see the interfaces column during the device discovery, use the View->Zoom Out to get to 80%)
 
 Step 0: Goto Fabric Menu 
 
