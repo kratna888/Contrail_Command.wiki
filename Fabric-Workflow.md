@@ -72,5 +72,7 @@ edit leaf nodes and associate the CSN node
 
 Step 8: spawn the BMS instance 
 
+Log into BMS and do dhclient for the interface that require IP.
+
 while creating the BMS instance - select existing server ( 3rd option ) 
 select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
