@@ -60,6 +60,8 @@ https://github.com/kratna888/OVS_Contrail/blob/master/Create_VN.png
 
 Step 6: Add Servers 
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/ADD_BMS.png)
+
 In the Servers menu - add physical servers .
 
 Step 7: Associate CSN to the leaf nodes 
