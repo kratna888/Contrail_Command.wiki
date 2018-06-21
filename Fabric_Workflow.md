@@ -56,7 +56,7 @@ Select one node at a time and assign the role accordingly role = leaf , role = s
 
 Step 5: Create VN 
 
-https://github.com/kratna888/OVS_Contrail/blob/master/Create_VN.png
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_VN.png)
 
 Step 6: Add Servers 
 
