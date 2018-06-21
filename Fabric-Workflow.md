@@ -70,11 +70,7 @@ Step 7: Associate CSN to the leaf nodes
 
 edit leaf nodes and associate the CSN node 
 
-Step 8: Create the first Virtual Network
-
-<add details here>
-
-Step 9: spawn the BMS instance 
+Step 8: spawn the BMS instance 
 
 while creating the BMS instance - select existing server ( 3rd option ) 
 select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
