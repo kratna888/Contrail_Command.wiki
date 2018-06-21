@@ -43,21 +43,29 @@ Once the boarding is complete , you will see the number of interfaces on the 4th
 
 Step 3:  Configure 
 
+![]( https://github.com/kratna888/OVS_Contrail/blob/master/ConfigureDevices.png)
+
 Select all the nodes and click on configure - provide time_zone = US/pacific 
 
 Step 4: role assignment 
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/RoleAssignment.png)
+
 Select one node at a time and assign the role accordingly role = leaf , role = spine 
 
-Step 5: Add Servers 
+Step 6: Service Node Assignment 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/CSN_NODE_ASSIGNMENT.png)
+
+Step 7: Add Servers 
 
 In the Servers menu - add physical servers .
 
-Step 6: Associate CSN to the leaf nodes 
+Step 8: Associate CSN to the leaf nodes 
 
 edit leaf nodes and associate the CSN node 
 
-Step 7: spawn the BMS instance 
+Step 9: spawn the BMS instance 
 
 while creating the BMS instance - select existing server ( 3rd option ) 
 select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
