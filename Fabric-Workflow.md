@@ -49,28 +49,32 @@ Select all the nodes and click on configure - provide time_zone = US/pacific
 
 Step 4: role assignment 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/RoleAssignment.png)
+![]( https://github.com/kratna888/OVS_Contrail/blob/master/RoleAssignment.png)
 
 Select one node at a time and assign the role accordingly role = leaf , role = spine 
 
 
 Step 5: Create VN 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_VN.png)
+![]( https://github.com/kratna888/OVS_Contrail/blob/master/Create_VN.png)
 
 Step 6: Add Servers 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/ADD_BMS.png)
+![]( https://github.com/kratna888/OVS_Contrail/blob/master/ADD_BMS.png)
 
 In the Servers menu - add physical servers .
 
 Step 7: Associate CSN to the leaf nodes 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/CSN_NODE_ASSIGNMENT.png)
+![]( https://github.com/kratna888/OVS_Contrail/blob/master/CSN_NODE_ASSIGNMENT.png)
 
 edit leaf nodes and associate the CSN node 
 
-Step 8: spawn the BMS instance 
+Step 8: Create the first Virtual Network
+
+<add details here>
+
+Step 9: spawn the BMS instance 
 
 while creating the BMS instance - select existing server ( 3rd option ) 
 select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
