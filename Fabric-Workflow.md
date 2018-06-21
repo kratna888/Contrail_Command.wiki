@@ -58,6 +58,10 @@ Step 5: Create VN
 
 ![]( https://github.com/kratna888/OVS_Contrail/blob/master/Create_VN.png)
 
+Note: there is a known issue with database sync which may cause VN creation to fail. If this happens, go to the old UI and create a VN from there. e.g. https://<contrail-ip>:8143 
+
+
+
 Step 6: Add Servers 
 
 ![]( https://github.com/kratna888/OVS_Contrail/blob/master/ADD_BMS.png)
