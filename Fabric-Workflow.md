@@ -64,6 +64,9 @@ Step 6: Add Servers
 
 In the Servers menu - add physical servers .
 
+while creating the BMS instance - select existing server ( 3rd option ) 
+select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
+
 Step 7: Associate CSN to the leaf nodes 
 
 ![]( https://github.com/kratna888/OVS_Contrail/blob/master/CSN_NODE_ASSIGNMENT.png)
@@ -73,6 +76,3 @@ edit leaf nodes and associate the CSN node
 Step 8: spawn the BMS instance 
 
 Log into BMS and do dhclient for the interface that require IP.
-
-while creating the BMS instance - select existing server ( 3rd option ) 
-select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
