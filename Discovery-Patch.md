@@ -1,4 +1,4 @@
-Steps to patch:
+### Steps to patch
 
 Login to the Control node of the cluster.
  
