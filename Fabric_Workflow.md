@@ -12,7 +12,9 @@ Step 1:  Create Fabric , Namespace , add Credentials
 
 Add two names spaces 
 
-![] (https://github.com/kratna888/OVS_Contrail/blob/master/NameSpace_TAG.png)
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/NameSpace_TAG.png) 
+
 
 1. IPV4 address family (e.g. ns-ipv4 ) with a tag=CIDR
 1. bgp-as (e.g. ns-asn) with a tag=ASN
