@@ -28,7 +28,9 @@ Step 3: Discover
 
 click on discover button , at the bottom of the UI , you will see a message notification when the discovery is complete. 
 
-PLEASE NOTE : The tag is a MANDATORY parameter 
+PLEASE NOTE : The tag is a MANDATORY parameter
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Add_TAG.png) 
 
 PLEASE NOTE: Currently , the discovery has an issue where it lists the same device twice, or wrong device name. Please apply the following patch .
 
