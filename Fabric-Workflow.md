@@ -79,6 +79,20 @@ Step 7: Associate CSN to the leaf nodes
 
 edit leaf nodes and associate the CSN node 
 
-Step 8: spawn the BMS instance 
+Step 8: 
+
+Case 1:  if dynamic IP is needed for the BMS instance 
+
+spawn the BMS instance 
 
 Log into BMS and do dhclient for the interface that require IP.
+
+Case 2: For an existing workload , if the IP needs to be retained 
+
+Log into the Contrail-Web UI , Goto Physical Interfaces , add the logical interface, server MAC and the IP ( IP on the workload load) 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Physical_Interface.png)
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/PhysicalInterface_MAC.png) 
+
+Spawn the BMS instance 
