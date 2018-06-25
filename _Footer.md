@@ -167,3 +167,14 @@ delete from endpoint where name='keystone';
 
 
 ==============================================
+
+
+BMS usecase 
+
+when the ens1f0 gets an IP, the default route is changes to default via 192.168.10.1 dev ens1f0
+
+hence lost external connectivity - 
+
+
+
+====================================
