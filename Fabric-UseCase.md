@@ -1,3 +1,29 @@
+# List of UseCases 
+
+1. creating a fabric
+
+2. discovering the underlay  ( Brownfield ) 
+
+3. defining an overlay
+
+4. defining the BMSes
+
+5. defining the BMS instances  ( Extending VLANs to TOR) 
+
+6. pinging between BMS2 and BMS4 ( L2) 
+
+7. pinging between BMS2 and BMS4  ( L3) 
+
+8. Applying Security Groups to BMS interface 
+
+9. Edge/Leaf software upgrade 
+
+10. BMS - LCM 
+
+
+
+
+
 # Extending VLAN to a ToR: 
 
 ## Topology 
