@@ -60,7 +60,11 @@ Step 5: Create VN
 
 ![]( https://github.com/kratna888/OVS_Contrail/blob/master/Create_VN.png)
 
-Note: there is a known issue with database sync which may cause VN creation to fail. If this happens, go to the old UI and create a VN from there. e.g. https://<contrail-ip>:8143 
+Note: there is a known issue with database sync which may cause VN creation to fail. If this happens, go to the old UI and create a VN from there. 
+e.g.  
+```
+ https:// <contrail-ip> :8143 
+```
 
 
 
@@ -70,7 +74,7 @@ Step 6: Add Servers
 
 In the Servers menu - add physical servers .
 
-while creating the BMS instance - select existing server ( 3rd option ) 
+Currently we support NoLCM mode ( LCM mode will be supported in the future ) - while creating the BMS instance - select existing server ( 3rd option ) 
 select the leaf node that is connected to the BMS along with the interface that is connecting the leaf to the BMS. 
 
 Step 7: Associate CSN to the leaf nodes 
