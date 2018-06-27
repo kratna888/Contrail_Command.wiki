@@ -62,6 +62,7 @@ Step 5: Create VN
 
 Note: there is a known issue with database sync which may cause VN creation to fail. If this happens, go to the old UI and create a VN from there. 
 e.g.  
+
 ```
  https:// <contrail-ip> :8143 
 ```
