@@ -47,7 +47,7 @@ Step 3:  Configure
 
 ![]( https://github.com/kratna888/OVS_Contrail/blob/master/ConfigureDevices.png)
 
-Select all the nodes and click on configure - provide time_zone = US/pacific 
+Select all the nodes and click on configure - For instance,  provide time_zone = US/pacific for DC in Sunnyvale, CA.
 
 Step 4: role assignment 
 
