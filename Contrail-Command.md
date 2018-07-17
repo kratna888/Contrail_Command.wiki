@@ -6,6 +6,8 @@ Pre-Requisites
 
 We recommend installing Contrail Command in an x86 server with Centos 7.4 as the baseOS. 
 
+
+
 Deployment Steps : 
 
 Step1: SCP the contrail-command image from the below mentioned gdrive to your server - use build contrail-command-061418.tar
@@ -19,6 +21,10 @@ Step 2: On your Server install the below mentioned packages - epel, python-pip, 
 ```
 yum -y install epel-release git ansible
 yum -y install python-pip
+```
+
+```
+yum -y install git ansible-2.4.2.0
 ```
 
 Step 3: git clone the contrail-command-deployer
