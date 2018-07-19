@@ -53,13 +53,22 @@ Currently below listed UseCases are supported
 
 ### UseCase Workflows  
 
-1. ### OnPrem Cluster Deployment 
+1. OnPrem Cluster Deployment 
 
 
-1. ### Discovery and provisioning of Networking Devices 
+1. Topology Discovery and provisioning of Networking Devices 
 
 
-1. ### overlay workloads 
+1. Overlay workloads 
 
 
-1. ### Predictive Analytics and Proactive Monitoring 
+1. BMS Manager 
+
+
+1. Predictive Analytics and Proactive Monitoring 
+
+
+1. Role Management 
+
+
+1. Application Policy Manager  
