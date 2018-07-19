@@ -17,7 +17,7 @@ Juniper Contrail Fabric solution is a turnkey solution for enterprise customers 
 
 The Juniper Contrail Fabric Solution solves the strain on enterprise businesses by securely automating the deployment processes of a scaled, complex environment. The key benefit of using Juniper Contrail Fabric Solution is automation of tasks, workflow visibility, initial and ongoing network provisioning across DataCenter Fabric. Current solution focuses on brownfield deployments while future releases of this software will cover both : brownfield and greenfield. 
 
-In addition Juniper Contrail Fabric Solution also provides a web-based portal interface for SDN controller solutions that orchestrates virtual network overlays. 
+In addition Juniper Contrail Fabric Solution also provides a web-based portal interface for SDN controller solutions that orchestrates virtual network overlays. This web-based portal is called Contrail-Command. 
 
 
 ### Juniper Contrail Fabric Solution Future Vision 
@@ -72,3 +72,9 @@ Currently below listed UseCases are supported
 
 
 1. Application Policy Manager  
+
+
+## OnPrem Cluster Deployment 
+
+The following steps summarizes how to use Contrail-Command to deploy a OpenStack Controller coupled with Contrail Networking Plugin
+
