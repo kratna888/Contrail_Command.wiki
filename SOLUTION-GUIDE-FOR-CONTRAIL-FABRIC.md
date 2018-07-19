@@ -38,9 +38,9 @@ Config Let manager
 
 ### Juniper Contrail Fabric Solution Components 
 
+* OnPrem Cloud Orchestrator - OpenStack coupled with Contrail Networking Plugin 
 * DataCenter Fabric Management 
 * BareMetal Server Manager 
-* OnPrem Cloud Orchestrator - OpenStack coupled with Contrail Networking Plugin 
 * Predictive Analytics and Proactive Monitoring 
 
 ### Juniper Contrail Fabric Solution UseCases  
@@ -56,7 +56,10 @@ Currently below listed UseCases are supported
 1. ### OnPrem Cluster Deployment 
 
 
+1. ### Discovery and provisioning of Networking Devices 
 
-1. ### Discovery of Networking Devices 
+
+1. ### overlay workloads 
 
 
+1. ### Predictive Analytics and Proactive Monitoring 
