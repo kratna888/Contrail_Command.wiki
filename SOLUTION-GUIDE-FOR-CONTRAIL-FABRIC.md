@@ -76,5 +76,8 @@ Currently below listed UseCases are supported
 
 ## OnPrem Cluster Deployment 
 
-The following steps summarizes how to use Contrail-Command to deploy a OpenStack Controller coupled with Contrail Networking Plugin
+The steps in the following link summarizes how to use Contrail-Command to deploy a OpenStack Controller coupled with Contrail Networking Plugin
 
+```
+https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
+```
