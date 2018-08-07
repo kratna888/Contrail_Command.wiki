@@ -11,10 +11,10 @@ We recommend installing Contrail Command in an x86 server with Centos 7.5 as the
 Deployment Steps : 
 
 
-Step 1: On your Server install the below mentioned packages - epel, python-pip, git, ansible.  python-pip MUST be installed after epee-release is installed when using CentOS7.
+Step 1: On your Server install the below mentioned packages - epel, python-pip, git, ansible.  python-pip MUST be installed after epel-release is installed when using CentOS7.
 
 ```
-yum -y install epel-release git ansible
+yum -y install epel-release 
 yum -y install python-pip
 ```
 
@@ -28,13 +28,21 @@ Step 2: git clone the contrail-command-deployer
 git clone https://github.com/Juniper/contrail-command-deployer.git
 ```
 
-Step 3: Goto the directory contrail-command-deployer and update the version that is needed in the file config/command_server.yml
+
+Please Note:  contrail-command-deployer will be published with the General Availability version that is needed in the file config/command_server.yml
+
+
+
+Step 3: Update the username /password in file contrail-command-deployer/config/command_server.yml; Then Goto Contrail-Contrail-Command-Deployer directory . 
+
+default login: admin
+password: contrail123
 
 ```
-cd contrail-command-deployer
+cd Contrail-Command-Deployer
 ```
 
-Step 4: Run the Playbook to deploy the contrail-command server 
+Step 4: Run the Playbook deploy.yml to deploy the Contrail-Command server 
 
 ```
 ansible-playbook playbooks/deploy.yml
@@ -46,6 +54,7 @@ https:// < IP > : 9091
 
 default login: admin
 password: contrail123
+
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Contrail-Command.png)
 
