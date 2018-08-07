@@ -64,7 +64,7 @@ synchronised to NTP server (10.84.5.100) at stratum 3
 Cluster Deployment Steps 
 ========================
 
-Demo Cluster Topology 
+Sample Cluster Topology 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Screen%20Shot%202018-06-12%20at%209.31.11%20PM.png)
 
