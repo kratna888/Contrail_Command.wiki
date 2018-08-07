@@ -4,7 +4,7 @@ Resource : A VM or Physical Server with 8 vCPU, 64G RAM, 300G disk.  The root di
 
 Pre-Requisites
 
-We recommend installing Contrail Command in an x86 server with Centos 7.4 as the baseOS. 
+We recommend installing Contrail Command in an x86 server with Centos 7.5 as the baseOS. 
 
 
 
