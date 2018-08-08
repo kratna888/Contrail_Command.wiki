@@ -22,7 +22,7 @@ yum -y install python-pip
 yum -y install git ansible-2.4.2.0
 ```
 
-Step 2: git clone the contrail-command-deployer
+Step 2: git clone the contrail-command-deployer [ The containers will be posted on hub.juniper.net ] , customer needs to get the username /password 
 
 ```
 git clone https://github.com/Juniper/contrail-command-deployer.git
