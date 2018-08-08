@@ -1,6 +1,6 @@
 # Welcome to the Contrail Command install wiki!
 
-Resource : A VM or Physical Server with 8 vCPU, 64G RAM, 300G disk.  The root directory should have minimum of 256G disk space. 
+Resource : A VM or Physical Server with 8 vCPU, 64G RAM, 300G disk.  Out of this 300G, 256G should be allocated to /root directory. 
 
 Pre-Requisites
 
