@@ -52,6 +52,8 @@ step 5: Once the playbook completes, log into Contrail-Command using
 
 https:// < Contrail-Command-Server-IP-Address > : 9091 
 
+Use the same username password that was provided in Step3. 
+
 default login: admin
 password: contrail123
 
