@@ -63,8 +63,24 @@ https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_Fabric.png)
 
-1. provisioning of Networking Devices
+Goto to Infrastructure --> Fabric . Select Existing Fabric 
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Create-Fabric-1.png)
+
+This will bring up a Create-Fabric Menu 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/FABRIC-1.png)
+
+1. Name - Provide a name of your fabric - For instance -  FABRIC 
+2. Two namespaces are needed - IP and ASN .  In the IP namespace , provide a subnet where all the underlay leaf and spine devices are part of.  ASN - This ASN number will be used for overlay iBGP peering. The Contrail SDN controller will peer with leaf and spine devices using this ASN number. 
+Provide the device credentials ; If there are different device family, Provide different CREDs to different device family. 
+
+Discovering the FABRIC : Click on the fabric icon so that disc 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Discovery.png)
+
+
+Minimum configuration necessary on these devices  Networking Devices
 
 Overlay workloads 
 
