@@ -1,4 +1,4 @@
-# SOLUTION GUIDE FOR ENTERPRISE MULTICLOUD 
+
 ****
 
 ## Document Conventions
