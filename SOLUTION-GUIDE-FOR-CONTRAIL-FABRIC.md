@@ -59,10 +59,14 @@ Currently below listed UseCases are supported
 https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment
 ```
 
-1. Topology Discovery and provisioning of Networking Devices 
+1. Topology Discovery and on-boarding of devices 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_Fabric.png)
+
+1. provisioning of Networking Devices
 
 
-1. Overlay workloads 
+Overlay workloads 
 
 
 1. BMS Manager 
