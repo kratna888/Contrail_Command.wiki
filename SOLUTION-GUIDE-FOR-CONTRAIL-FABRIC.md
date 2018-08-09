@@ -102,7 +102,11 @@ Overlay workloads
 1. BMS Manager 
 
 
-1. Predictive Analytics and Proactive Monitoring 
+# Predictive Analytics and Proactive Monitoring 
+
+Juniper Appformix is a tool that provides predictive analytics and proactive warnings and alarms for the network that is being managed by Contrail Fabric  
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/AppFormix-ToplogyView.png) 
 
 
 1. Role Management 
