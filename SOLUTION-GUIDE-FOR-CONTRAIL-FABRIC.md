@@ -55,7 +55,9 @@ Currently below listed UseCases are supported
 
 1. OnPrem Cluster Deployment 
 
-![](https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment)
+```
+https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment
+```
 
 1. Topology Discovery and provisioning of Networking Devices 
 
