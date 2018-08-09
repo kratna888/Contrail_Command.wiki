@@ -53,7 +53,7 @@ Currently below listed UseCases are supported
 
 ### UseCase Workflows  
 
-1. OnPrem Cluster Deployment 
+1. Orchestrating VM workloads and BMS workloads in OnPrem Cluster Deployment 
 
 ```
 https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment
@@ -75,12 +75,26 @@ This will bring up a Create-Fabric Menu
 2. Two namespaces are needed - IP and ASN .  In the IP namespace , provide a subnet where all the underlay leaf and spine devices are part of.  ASN - This ASN number will be used for overlay iBGP peering. The Contrail SDN controller will peer with leaf and spine devices using this ASN number. 
 Provide the device credentials ; If there are different device family, Provide different CREDs to different device family. 
 
-Discovering the FABRIC : Click on the fabric icon so that disc 
+3. Discovering the FABRIC : Click on the fabric icon so that discovery of the DC fabric starts.
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Discovery.png)
 
 
-Minimum configuration necessary on these devices  Networking Devices
+4. Minimum configuration necessary on these devices  Networking Devices: NTP server IP, Timezones are mandatory configuration. 
+
+![] () 
+
+5. Role assignment of the devices :  In this Solution Test Bed example - qfx2 and qfx3 are spines whereas qfx2, qfx3, qfx5,qfx7 are leaf devices 
+
+Step 6: Add Virtual Networks VN-BLUE and VN-RED
+
+Goto to Infrastructure --> Workloads --> VirtualNetworks
+
+![]() 
+
+Step 7: Spawn VMs and BMS instances 
+
+Goto Infrastructure --> workloads --> instances 
 
 Overlay workloads 
 
