@@ -38,9 +38,9 @@ Config Let manager
 
 ### Juniper Contrail Fabric Solution Components 
 
-* OnPrem Cloud Orchestrator - OpenStack coupled with Contrail Networking Plugin 
-* DataCenter Fabric Management 
-* BareMetal Server Manager 
+* OnPrem Cloud Orchestrator ( VMs, BMS, Containers ) - OpenStack coupled with Contrail Networking Plugin 
+* DataCenter Fabric Management ( Currently Juniper devices are supported; Cisco and Arista will be supported for DC Fabric ) 
+* VMs, BareMetal Server Manager and Containers 
 * Predictive Analytics and Proactive Monitoring 
 
 ### Juniper Contrail Fabric Solution UseCases  
@@ -48,8 +48,19 @@ Config Let manager
 Currently below listed UseCases are supported
 
 * OnPrem Cluster Deployment 
-* Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter 
-* Deployment of 
+* Discovery of DC fabric 
+* Orchestration of VM, BMS workloads 
+* Predictive Analytics and Proactive Monitoring 
+
+## OnPrem Cluster Deployment 
+
+The steps in the following link summarizes how to use Contrail-Command to deploy a OpenStack Controller coupled with Contrail Networking Plugin
+
+```
+https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
+```
+
+## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter 
 
 ### UseCase Workflows  
 
@@ -92,19 +103,44 @@ Goto to Infrastructure --> Workloads --> VirtualNetworks
 
 ![]() 
 
-Step 7: Spawn VMs and BMS instances 
+Step 7 : Create Security groups for VMs: VM-SG and Security groups for BMS: BMS-SG 
+
+## Overlay workloads 
+
+Step 8: Spawn VMs and BMS instances 
 
 Goto Infrastructure --> workloads --> instances 
 
-Overlay workloads 
+Spawn a VM called VM-BLUE in VN-BLUE virtual network 
 
+![]() 
+
+Spawn a VM called VM-RED in VN-RED virtual network ( default IPAM and subnet 192.168.10.0/24) 
+
+![]() 
+
+Spawn a BMS-BLUE in VN-BLUE virtual network   ( default IPAM and subnet 192.168.20.0/24 ) 
+
+![]() 
+
+Spawn a BMS-RED IN VN-RED in virtual network 
+
+![]() 
+
+Verify connectivity between VM-BLUE and BMS-BLUE 
+
+
+Verify Connectivity between VM-RED and BMS-RED 
+
+
+Verify Connectivity between BMS-BLUE and BMS-RED 
 
 1. BMS Manager 
 
 
 # Predictive Analytics and Proactive Monitoring 
 
-Juniper Appformix is a tool that provides predictive analytics and proactive warnings and alarms for the network that is being managed by Contrail Fabric  
+Juniper Appformix is a tool that provides predictive analytics and proactive warnings and alarms for the network that is being managed by Contrail Fabric. Appformix will be integrated into Contrail-Command in Release 5.x. In the meantime, Appformix integration into Contrail-Command is done via CLI 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/AppFormix-ToplogyView.png) 
 
@@ -115,10 +151,3 @@ Juniper Appformix is a tool that provides predictive analytics and proactive war
 1. Application Policy Manager  
 
 
-## OnPrem Cluster Deployment 
-
-The steps in the following link summarizes how to use Contrail-Command to deploy a OpenStack Controller coupled with Contrail Networking Plugin
-
-```
-https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
-```
