@@ -5,36 +5,34 @@
 
 ## Problem Statement 
 
-Enterprises Business Entities deploy networking devices in large scale in their data centers. In a typical deployment , a manual process is followed to load the devices with software and to add baseline configuration via cli so that the device can start communicating with the rest of the network. This manual process is human-error-prone, costly and could very well be time-consuming ( parallel processing of configuration and deployment . Enterprise customers would prefer a faster , simpler, secure and scalable solution to this complex issue.
+Enterprises Business Entities deploy networking devices in large scale in their data centers. In a typical deployment , a manual process is followed to load the devices with software and to add baseline configuration via cli so that the devices can start communicating with the rest of the network. This manual process is human-error-prone, costly and could very well be time-consuming. Enterprise customers would prefer a faster , simpler, secure and scalable solution to this complex issue.
  
-Consistent - using templates 
-Customizable - using templates 
-Faster - parallel threads configuring multiple devices simultaneously  
-
 ## Solution Overview
 
-Juniper Contrail Fabric solution is a turnkey solution for enterprise customers to ease the provisioning updates in an existing network devices in data centers and workflow automation in virtualized environment . The Juniper Contrail Fabric solution provides a unified approach to configure enterprise networking devices comprised of Juniper routers and switches with near zero touch deployment experience. In addition, it combines the most common operational tasks into a dashboard view decoupled from underlying physical hardware. 
+Juniper Contrail Fabric is a turnkey solution for enterprise customers bring up a new data center ( GreenField) using ZeroTouchProvisioning or to ease the provisioning updates in an existing ( BrownField ) network devices in data centers and workflow automation in virtualized environment and BareMetal Server . The Juniper Contrail Fabric solution provides a unified approach to configure enterprise networking devices comprised of Juniper routers and switches with near zero touch deployment experience. In addition, it combines the most common operational tasks into a dashboard view decoupled from underlying physical hardware. 
 
-The Juniper Contrail Fabric Solution solves the strain on enterprise businesses by securely automating the deployment processes of a scaled, complex environment. The key benefit of using Juniper Contrail Fabric Solution is automation of tasks, workflow visibility, initial and ongoing network provisioning across DataCenter Fabric. Current solution focuses on brownfield deployments while future releases of this software will cover both : brownfield and greenfield. 
+The Juniper Contrail Fabric Solution solves the strain on enterprise businesses by securely automating the deployment processes of a scaled, complex environment. The key benefit of using Juniper Contrail Fabric Solution is automation of tasks, workflow visibility, initial and ongoing network provisioning across DataCenter Fabric. 
 
 In addition Juniper Contrail Fabric Solution also provides a web-based portal interface for SDN controller solutions that orchestrates virtual network overlays. This web-based portal is called Contrail-Command. 
 
+Consistent - using templates 
+Customizable - using templates 
+Faster - parallel threads configuring multiple devices simultaneously
 
 ### Juniper Contrail Fabric Solution Future Vision 
 
-In the future, Juniper Contrail Fabric Solution can provision enterprise networking devices comprised of non-Juniper routers and switches. In addition, zero touch provision ( day 0) is also planned for the future release of Contrail Fabric Solution. The zero touch provisioning includes automatic discovery of the devices and automatic push of predefined configuration and images as the devices come online. 
+In the future, Juniper Contrail Fabric Solution can provision enterprise networking devices comprised of non-Juniper routers and switches. In addition, zero touch provision ( day 0) is also planned for the future release of Contrail Fabric Solution. The zero touch provisioning includes automatic discovery of the devices and automatic push of baseline configuration and images as the devices come online. 
 Organize devices in a logical hierarchy - categorization by role, type or other specification 
-Config Let manager 
+ConfigLet manager 
 
-### Below are the highlights of Juniper Contrail Fabric Solution 
+### Below are the highlights of Juniper Enterprise MultiCloud Solution  
 
 * Discovery of networking devices in the datacenter 
 * Automatic provisioning of the discovered networking devices - simplified and consistent , Centrally Managed . 
 * Dashboard for launching and maintaining overlay workloads 
-* Multi-Cloud ( Is this part of 5.0.1 ) check with Vineet / Sanju 
-* Role based privileges -  ( is it integrated with AAA , RADIUS , TACACS) ? 
-* Software upgrades , ISSU, 
-* Configlets Manager ( stores in where ?, rollbacks , few versions of the configs ) - devices are groups and configs are pushed. 
+* Role based privileges 
+* Software upgrades  
+* Configlets Manager
 
 ### Juniper Contrail Fabric Solution Components 
 
