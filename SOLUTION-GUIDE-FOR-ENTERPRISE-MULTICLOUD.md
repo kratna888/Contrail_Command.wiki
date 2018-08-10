@@ -111,15 +111,15 @@ Step 8: Spawn VMs and BMS instances
 
 Goto Infrastructure --> workloads --> instances 
 
-Spawn a VM called VM-BLUE in VN-BLUE virtual network 
+Spawn a VM called VM-BLUE in VN-BLUE virtual network ( default IPAM and subnet 192.168.10.0/24 )
 
-![]() 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/VN-BLUE.png) 
 
-Spawn a VM called VM-RED in VN-RED virtual network ( default IPAM and subnet 192.168.10.0/24) 
+Spawn a VM called VM-RED in VN-RED virtual network ( default IPAM and subnet 192.168.20.0/24) 
 
-![]() 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/VN-RED.png) 
 
-Spawn a BMS-BLUE in VN-BLUE virtual network   ( default IPAM and subnet 192.168.20.0/24 ) 
+Spawn a BMS-BLUE in VN-BLUE virtual network    
 
 ![]() 
 
@@ -149,4 +149,3 @@ Juniper Appformix is a tool that provides predictive analytics and proactive war
 
 
 1. Application Policy Manager  
-
