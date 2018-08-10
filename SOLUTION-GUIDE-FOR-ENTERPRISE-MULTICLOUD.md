@@ -57,49 +57,44 @@ The steps in the following link summarizes how to use Contrail-Command to deploy
 ```
 https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
 ```
+## Bringup a new DataCenter Cluster ( Greenfield - ZTP ) 
 
-## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter 
+## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter ( BrownField ) 
 
 ### UseCase Workflows  
 
-1. Orchestrating VM workloads and BMS workloads in OnPrem Cluster Deployment 
+1. Orchestrating of VM workloads and BMS workloads in OnPrem Cluster Deployment 
+
+Contrail Cluster Deployment  steps can be found in the following link : 
 
 ```
 https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment
 ```
 
-Bringup a new DataCenter Cluster ( Greenfield - ZTP ) 
-
-
-
-
-
-1. Topology Discovery and on-boarding of devices 
+2. Topology Discovery and on-boarding of devices : Goto to Infrastructure --> Fabric . Select Existing Fabric
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_Fabric.png)
 
-Goto to Infrastructure --> Fabric . Select Existing Fabric 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Create-Fabric-1.png)
 
 This will bring up a Create-Fabric Menu 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/FABRIC-1.png)
-
 1. Name - Provide a name of your fabric - For instance -  FABRIC 
 2. Two namespaces are needed - IP and ASN .  In the IP namespace , provide a subnet where all the underlay leaf and spine devices are part of.  ASN - This ASN number will be used for overlay iBGP peering. The Contrail SDN controller will peer with leaf and spine devices using this ASN number. 
 Provide the device credentials ; If there are different device family, Provide different CREDs to different device family. 
 
-3. Discovering the FABRIC : Click on the fabric icon so that discovery of the DC fabric starts.
+![](https://github.com/kratna888/OVS_Contrail/blob/master/FABRIC-1.png)
+
+3. Discovering the FABRIC : Click on the fabric icon so that discovery of the DC fabric starts. When the discovery is complete , a message will pop up on the bottom right-hand corner. 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Discovery.png)
-
 
 4. Baseline configuration necessary on these devices  Networking Devices: NTP server IP, Timezones are mandatory configuration. 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/NTP_Config.png) 
 
-5. Role assignment of the devices :  In this Solution Test Bed example - qfx2 and qfx3 are spines whereas qfx2, qfx3, qfx5,qfx7 are leaf devices 
+5. Role assignment of the devices :  Spine roles and Leaf roles can be assigned accordingly to the devices. 
 
 Step 6: Add Virtual Networks VN-BLUE and VN-RED
 
@@ -108,6 +103,8 @@ Goto to Infrastructure --> Workloads --> VirtualNetworks
 ![]() 
 
 Step 7 : Create Security groups for VMs: VM-SG and Security groups for BMS: BMS-SG 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/SG-Create.png)
 
 ## Overlay workloads 
 
