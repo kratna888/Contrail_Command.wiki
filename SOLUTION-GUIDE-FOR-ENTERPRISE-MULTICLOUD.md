@@ -75,6 +75,9 @@ https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment
 
 2. Topology Discovery and on-boarding of devices : Goto to Infrastructure --> Fabric . Select Existing Fabric
 
+<below diagram needs to be changed > 
+
+What is brownField - leaf and spine devices have baseline configs 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_Fabric.png)
 
 
@@ -142,6 +145,9 @@ Verify Connectivity between BMS-BLUE and BMS-RED
 
 
 # Predictive Analytics and Proactive Monitoring 
+
+
+provide - links pre-req and to deployment 
 
 Juniper Appformix is a tool that provides predictive analytics and proactive warnings and alarms for the network that is being managed by EMC. Appformix will be integrated into Contrail-Command in Release 5.x. In the meantime, Appformix integration into Contrail-Command is done via CLI 
 
