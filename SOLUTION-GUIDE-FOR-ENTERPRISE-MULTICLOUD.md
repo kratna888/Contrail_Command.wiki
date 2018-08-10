@@ -93,7 +93,7 @@ Provide the device credentials ; If there are different device family, Provide d
 
 4. Minimum configuration necessary on these devices  Networking Devices: NTP server IP, Timezones are mandatory configuration. 
 
-![] () 
+![] (https://github.com/kratna888/OVS_Contrail/blob/master/NTP_Config.png) 
 
 5. Role assignment of the devices :  In this Solution Test Bed example - qfx2 and qfx3 are spines whereas qfx2, qfx3, qfx5,qfx7 are leaf devices 
 
