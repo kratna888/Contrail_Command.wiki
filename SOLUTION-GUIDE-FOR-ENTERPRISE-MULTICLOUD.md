@@ -91,7 +91,7 @@ Provide the device credentials ; If there are different device family, Provide d
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Discovery.png)
 
 
-4. Minimum configuration necessary on these devices  Networking Devices: NTP server IP, Timezones are mandatory configuration. 
+4. Baseline configuration necessary on these devices  Networking Devices: NTP server IP, Timezones are mandatory configuration. 
 
 ![] (https://github.com/kratna888/OVS_Contrail/blob/master/NTP_Config.png) 
 
