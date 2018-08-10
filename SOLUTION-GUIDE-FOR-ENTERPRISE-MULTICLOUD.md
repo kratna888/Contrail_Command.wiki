@@ -121,11 +121,11 @@ Spawn a VM called VM-RED in VN-RED virtual network ( default IPAM and subnet 192
 
 Spawn a BMS-BLUE in VN-BLUE virtual network    
 
-![]() 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/BMS-BLUE.png) 
 
 Spawn a BMS-RED IN VN-RED in virtual network 
 
-![]() 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/BMS-RED.png) 
 
 Verify connectivity between VM-BLUE and BMS-BLUE 
 
