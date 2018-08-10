@@ -3,6 +3,8 @@
 
 ## Document Conventions
 
+EMC - Enterprise MultiCloud 
+
 ## Problem Statement 
 
 Enterprises Business Entities deploy networking devices in large scale in their data centers. In a typical deployment , a manual process is followed to load the devices with software and to add baseline configuration via cli so that the devices can start communicating with the rest of the network. This manual process is human-error-prone, costly and could very well be time-consuming. Enterprise customers would prefer a faster , simpler, secure and scalable solution to this complex issue.
