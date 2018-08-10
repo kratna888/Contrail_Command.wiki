@@ -9,19 +9,19 @@ Enterprises Business Entities deploy networking devices in large scale in their 
  
 ## Solution Overview
 
-Juniper Contrail Fabric is a turnkey solution for enterprise customers bring up a new data center ( GreenField) using ZeroTouchProvisioning or to ease the provisioning updates in an existing ( BrownField ) network devices in data centers and workflow automation in virtualized environment and BareMetal Server . The Juniper Contrail Fabric solution provides a unified approach to configure enterprise networking devices comprised of Juniper routers and switches with near zero touch deployment experience. In addition, it combines the most common operational tasks into a dashboard view decoupled from underlying physical hardware. 
+Juniper EMC  is a turnkey solution for enterprise customers bring up a new data center ( GreenField) using ZeroTouchProvisioning or to ease the provisioning updates in an existing ( BrownField ) network devices in data centers and workflow automation in virtualized environment and BareMetal Server . The Juniper EMC solution provides a unified approach to configure enterprise networking devices comprised of Juniper routers and switches with near zero touch deployment experience. In addition, it combines the most common operational tasks into a dashboard view decoupled from underlying physical hardware. 
 
-The Juniper Contrail Fabric Solution solves the strain on enterprise businesses by securely automating the deployment processes of a scaled, complex environment. The key benefit of using Juniper Contrail Fabric Solution is automation of tasks, workflow visibility, initial and ongoing network provisioning across DataCenter Fabric. 
+The Juniper EMC Solution solves the strain on enterprise businesses by securely automating the deployment processes of a scaled, complex environment. The key benefit of using Juniper EMC Solution is automation of tasks, workflow visibility, initial and ongoing network provisioning across DataCenter Fabric. 
 
-In addition Juniper Contrail Fabric Solution also provides a web-based portal interface for SDN controller solutions that orchestrates virtual network overlays. This web-based portal is called Contrail-Command. 
+In addition Juniper EMC Solution also provides a web-based portal interface for SDN controller solutions that orchestrates virtual network overlays. This web-based portal is called Contrail-Command. 
 
 Consistent - using templates 
 Customizable - using templates 
 Faster - parallel threads configuring multiple devices simultaneously
 
-### Juniper Contrail Fabric Solution Future Vision 
+### Juniper EMC Solution Future Vision 
 
-In the future, Juniper Contrail Fabric Solution can provision enterprise networking devices comprised of non-Juniper routers and switches. In addition, zero touch provision ( day 0) is also planned for the future release of Contrail Fabric Solution. The zero touch provisioning includes automatic discovery of the devices and automatic push of baseline configuration and images as the devices come online. 
+In the future, Juniper EMC Solution can provision enterprise networking devices comprised of non-Juniper routers and switches. In addition, zero touch provision ( day 0) is also planned for the future release of EMC Solution. The zero touch provisioning includes automatic discovery of the devices and automatic push of baseline configuration and images as the devices come online. 
 Organize devices in a logical hierarchy - categorization by role, type or other specification 
 ConfigLet manager 
 
@@ -34,14 +34,14 @@ ConfigLet manager
 * Software upgrades  
 * Configlets Manager
 
-### Juniper Contrail Fabric Solution Components 
+### Juniper EMC Solution Components 
 
 * OnPrem Cloud Orchestrator ( VMs, BMS, Containers ) - OpenStack coupled with Contrail Networking Plugin 
 * DataCenter Fabric Management ( Currently Juniper devices are supported; Cisco and Arista will be supported for DC Fabric ) 
 * VMs, BareMetal Server Manager and Containers 
 * Predictive Analytics and Proactive Monitoring 
 
-### Juniper Contrail Fabric Solution UseCases  
+### Juniper EMC Solution UseCases  
 
 Currently below listed UseCases are supported
 
@@ -141,7 +141,7 @@ Verify Connectivity between BMS-BLUE and BMS-RED
 
 # Predictive Analytics and Proactive Monitoring 
 
-Juniper Appformix is a tool that provides predictive analytics and proactive warnings and alarms for the network that is being managed by Contrail Fabric. Appformix will be integrated into Contrail-Command in Release 5.x. In the meantime, Appformix integration into Contrail-Command is done via CLI 
+Juniper Appformix is a tool that provides predictive analytics and proactive warnings and alarms for the network that is being managed by EMC. Appformix will be integrated into Contrail-Command in Release 5.x. In the meantime, Appformix integration into Contrail-Command is done via CLI 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/AppFormix-ToplogyView.png) 
 
