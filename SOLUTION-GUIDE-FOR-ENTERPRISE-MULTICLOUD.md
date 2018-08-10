@@ -68,6 +68,12 @@ https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
 https://github.com/kratna888/Contrail_Command/wiki/Contrail_Cluster_Deployment
 ```
 
+Bringup a new DataCenter Cluster ( Greenfield - ZTP ) 
+
+
+
+
+
 1. Topology Discovery and on-boarding of devices 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_Fabric.png)
