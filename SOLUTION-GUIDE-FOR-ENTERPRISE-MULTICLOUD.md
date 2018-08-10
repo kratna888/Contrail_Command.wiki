@@ -100,7 +100,7 @@ Step 6: Add Virtual Networks VN-BLUE and VN-RED
 
 Goto to Infrastructure --> Workloads --> VirtualNetworks
 
-![]() 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/VirtualNetwork.png) 
 
 Step 7 : Create Security groups for VMs: VM-SG and Security groups for BMS: BMS-SG 
 
