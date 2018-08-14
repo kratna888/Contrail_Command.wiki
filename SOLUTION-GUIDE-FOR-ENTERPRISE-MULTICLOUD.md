@@ -87,6 +87,16 @@ GreenField solution automates the configuration of underlay network devices in D
 6. Fabric Subnet -  used for links between the leaf & spine devices 
 7. Loopback Subnet - Used for loopback of the leaf and spine devices 
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Device_Discovery-workFlow2.png)
+
+Once the above mentioned parameters are provided, click next, ZTP will automatically trigger the discovery of the network devices and assign mgmt IPs on em0 interfaces or vme interfaces . 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Device_Discovery-hostname_ip_vendor.png)
+
+Once the IPs are assigned for these devices, ZTP will ssh onboard the devices ( ZTP will ssh to the devices and read the physical and logical interfaces ) 
+
+Then 
+
 ## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter ( BrownField ) 
 
 ### UseCase Workflows  
