@@ -61,6 +61,26 @@ https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
 ```
 ## Bringup a new DataCenter Cluster ( Greenfield - ZTP ) 
 
+1. Goto Fabric Menu 
+
+!()[https://github.com/kratna888/OVS_Contrail/blob/master/GreenField-CreateFabric-2.png]
+
+1. Create a Fabric - Select New Fabric (Beta)  ;Then Click on Create 
+
+!()[https://github.com/kratna888/OVS_Contrail/blob/master/GreenField_Fabric.png]
+
+1. Now provide the necessary parameters to create the fabric 
+
+!()[https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric-Parameters-1.png]
+
+!()[https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric-Parameters-2.png]
+
+1. Provide a name for the fabric 
+2. Provide credentials for the devices 
+3. Minimum Number of Devices ZTPed - ZTP will wait at least for this many number of devices to be discovered 
+4. Node Profiles - Currently supported profiles are MX & QFX. ( In the future non-Juniper devices will be supported as part of node profiles) 
+5. Management subnet - This is the subnet 
+
 ## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter ( BrownField ) 
 
 ### UseCase Workflows  
