@@ -63,21 +63,21 @@ https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
 
 GreenField solution automates the configuration of underlay network devices in DataCenter IP Fabric. User needs to provide the management subnet that will be used by ZTP server. The ZTP server offers IPs to the network device from this subnet. 
 
-!()[https://github.com/kratna888/OVS_Contrail/blob/master/GreenFieldTopology.png]
+![](https://github.com/kratna888/OVS_Contrail/blob/master/GreenFieldTopology.png)
 
 1. Goto Fabric Menu 
 
-!()[https://github.com/kratna888/OVS_Contrail/blob/master/GreenField-CreateFabric-2.png]
+![](https://github.com/kratna888/OVS_Contrail/blob/master/GreenField-CreateFabric-2.png)
 
 1. Create a Fabric - Select New Fabric (Beta)  ;Then Click on Create 
 
-!()[https://github.com/kratna888/OVS_Contrail/blob/master/GreenField_Fabric.png]
+![](https://github.com/kratna888/OVS_Contrail/blob/master/GreenField_Fabric.png)
 
 1. Now provide the necessary parameters to create the fabric 
 
-!()[https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric-Parameters-1.png]
+![](https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric-Parameters-1.png)
 
-!()[https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric-Parameters-2.png]
+![](https://github.com/kratna888/OVS_Contrail/blob/master/CreateFabric-Parameters-2.png)
 
 1. Provide a name for the fabric 
 2. Provide credentials for the devices 
