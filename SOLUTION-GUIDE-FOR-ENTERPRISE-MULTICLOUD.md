@@ -61,7 +61,7 @@ https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
 ```
 ## Bringup a new DataCenter Cluster ( Greenfield - ZTP ) 
 
-GreenField solution automates the configuration of underlay network devices in DataCenter IP Fabric. User needs to provide the management subnet that will be used by ZTP server. The ZTP server offers IPs to the network device from this subnet. 
+GreenField solution automates the configuration of underlay network devices in DataCenter IP Fabric. In this solution, there two elements introduced : a ZTP server and ZTP switch. A VLAN is configured in the ZTP switch.  The em0 interfaces from the leaf and spine devices need to be connected to the ZTP switch and are part of this vlan. ZTP server is also connected to this ZTP switch. The leaf & spine devices are racked and set to factory default. When these devices are at factory default, they do DHCP broadcast request , this request is received by the ZTP server. The ZTP server offers IP to these devices from the subnet that is configured by the user.  User needs to provide the management subnet that will be used by ZTP server. The ZTP server offers IPs to the network device from this subnet. 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/GreenFieldTopology.png)
 
@@ -83,7 +83,9 @@ GreenField solution automates the configuration of underlay network devices in D
 2. Provide credentials for the devices 
 3. Minimum Number of Devices ZTPed - ZTP will wait at least for this many number of devices to be discovered 
 4. Node Profiles - Currently supported profiles are MX & QFX. ( In the future non-Juniper devices will be supported as part of node profiles) 
-5. Management subnet - This is the subnet 
+5. Management subnet - From this subnet, ZTP server will offer IPs to the leaf and spine devices. 
+6. Fabric Subnet -  used for links between the leaf & spine devices 
+7. Loopback Subnet - Used for loopback of the leaf and spine devices 
 
 ## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter ( BrownField ) 
 
