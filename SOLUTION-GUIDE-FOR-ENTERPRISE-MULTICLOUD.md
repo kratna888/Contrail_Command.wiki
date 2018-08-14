@@ -61,6 +61,10 @@ https://github.com/kratna888/Contrail_Command/wiki/Contrail-Command
 ```
 ## Bringup a new DataCenter Cluster ( Greenfield - ZTP ) 
 
+GreenField solution automates the configuration of underlay network devices in DataCenter IP Fabric. User needs to provide the management subnet that will be used by ZTP server. The ZTP server offers IPs to the network device from this subnet. 
+
+!()[https://github.com/kratna888/OVS_Contrail/blob/master/GreenFieldTopology.png]
+
 1. Goto Fabric Menu 
 
 !()[https://github.com/kratna888/OVS_Contrail/blob/master/GreenField-CreateFabric-2.png]
