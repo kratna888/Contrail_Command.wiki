@@ -112,7 +112,7 @@ Click on the right hand side '...'  to open the Role Assignment window .  There 
 
 There are 3 roles for the overlay. Based on the device type , overlay role assignment is auto-selected. 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/Overlay_Role_Assignment.png]
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Overlay_Role_Assignment.png)
 
 ## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter ( BrownField ) 
 
