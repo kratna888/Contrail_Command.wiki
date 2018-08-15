@@ -95,14 +95,24 @@ Once the above mentioned parameters are provided, click next, ZTP will automatic
 
 Once the IPs are assigned for these devices, ZTP will ssh to the devices and onboard the devices ( ZTP will ssh to the devices and read the physical and logical interfaces ) 
 
-!()[https://github.com/kratna888/OVS_Contrail/blob/master/Discovery_Onboarding_Done.png]
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Discovery_Onboarding_Done.png)
 
 
 Role assignments - There are two roles in underlay - Leaf & Spine and there are 3 roles assignments in overlay CRB Access, CRB Gateway, DC Gateway 
 
 The roles depends on the type of qfx device. For instance, if the qfx device is 5100 - then it can only be leaf and CRB Access. 
 
+Below is the role assignment screen 
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Role_Assignment_Overlay_Underlay.png)
+
+Click on the right hand side '...'  to open the Role Assignment window .  There are two roles in the underlay : leaf and spine 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Underlay_Role_Assignment.png)
+
+There are 3 roles for the overlay. Based on the device type , overlay role assignment is auto-selected. 
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Overlay_Role_Assignment.png]
 
 ## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter ( BrownField ) 
 
