@@ -184,10 +184,12 @@ Verify Connectivity between BMS-BLUE and BMS-RED
 1. BMS Manager 
 
 
+1. Application Policy Manager   - Security Group can be created from the Contrail-Command 
+
+
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_SG.png)
+
 # Predictive Analytics and Proactive Monitoring 
-
-
-provide - links pre-req and to deployment 
 
 Juniper Appformix is a tool that provides predictive analytics and proactive warnings and alarms for the network that is being managed by EMC. Appformix will be integrated into Contrail-Command in Release 5.x. In the meantime, Appformix integration into Contrail-Command is done via CLI 
 
@@ -199,8 +201,3 @@ https://git.juniper.net/appformix/faq/wikis/AppFormix-Installation-for-Openstack
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/AppFormix-ToplogyView.png) 
 
-
-1. Application Policy Manager   - Security Group can be created from the Contrail-Command 
-
-
-![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_SG.png)
