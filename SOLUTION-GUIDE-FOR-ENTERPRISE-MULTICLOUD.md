@@ -93,9 +93,13 @@ Once the above mentioned parameters are provided, click next, ZTP will automatic
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Device_Discovery-hostname_ip_vendor.png)
 
-Once the IPs are assigned for these devices, ZTP will ssh onboard the devices ( ZTP will ssh to the devices and read the physical and logical interfaces ) 
+Once the IPs are assigned for these devices, ZTP will ssh to the devices and onboard the devices ( ZTP will ssh to the devices and read the physical and logical interfaces ) 
 
-Then 
+Role assignments - There are two roles in underlay - Leaf & Spine and there are 3 roles assignments in overlay CRB Access, CRB Gateway, DC Gateway 
+
+The roles depends on the type of qfx device. For instance, if the qfx device is 5100 - then it can only be leaf and CRB Access. 
+
+
 
 ## Discovery of Networking Devices ( Juniper Routers and Switches ) in a DataCenter ( BrownField ) 
 
@@ -196,7 +200,7 @@ https://git.juniper.net/appformix/faq/wikis/AppFormix-Installation-for-Openstack
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/AppFormix-ToplogyView.png) 
 
 
-1. Role Management 
+1. Application Policy Manager   - Security Group can be created from the Contrail-Command 
 
 
-1. Application Policy Manager  
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_SG.png)
