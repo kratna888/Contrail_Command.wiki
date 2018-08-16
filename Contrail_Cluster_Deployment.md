@@ -1,21 +1,19 @@
 #Welcome to Contrail Cloud Deployment Guide !
 
-Below is a list of prerequisites that needs to be taken care of prior to the deployment 
-
-step a : Resource Request
+### Resource Request
 
 Contrail Controller - 8 vcpu , 64G memory , 300 G storage 
 Openstack Controller - 4 vCPU , 32G Memory , 100G Storage 
 CSN :  4 vCPU , 16G Memory , 100G Storage 
 Compute nodes  - depends on the workloads 
 
-Step b: Ping Test. 
-
-Acronyms 
+### Acronyms 
 
 CC - Contrail-Command 
 
+### prerequisites 
 
+Ping Test
 There are various roles in a Cluster Deployment:
  
 a) Contrail-Controller Node
@@ -144,5 +142,4 @@ Step 7:  Verify the Summary of your cluster configuration and click provision .
 
 
 *******************************************************************************
-
 
