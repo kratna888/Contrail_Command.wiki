@@ -41,6 +41,10 @@ Cluster Deployment Steps
 
 Sample Cluster Topology 
 
+1. Non-HA ( Only one Contrail Controller and Only One OpenStack Controller ) 
+2. Single Compute 
+3. Single Contrail Services Node 
+
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Screen%20Shot%202018-06-12%20at%209.31.11%20PM.png)
 
 
@@ -116,19 +120,19 @@ Step 4: Select the orchestration node; check the advanced option
 Control & Data network internal VIP = Management Network Virtual IP address  <--- this is your internal VIP = external 
 ```
 
-Please note currently due to a bug ,you cannot specify different VIPs for internal and external. In addition, this VIP IP must be routable so in my case, I had chosen an IP from mgmt network. 
+Internal VIP - VIP for the data network 
 
-Kolla Globals : If you have non HA setup ,
+External ( and Control)  VIP - VIP for mgmt interface 
 
-``` 
-enable_haproxy    yes
-```
+Click on Advance Options if you need customize your deployment. For instance, if ironic is not needed and if you are not going to use Life Cycle Management in CC. Then you need not deploy Ironic . In CC , it is handle by a key-value pair .
 
-If you have HA setup , this value will be automatically set to yes. 
+Kolla Globals : 
 
-select the openstack node 
+Ironic_enable = Yes 
 
-Step 5: Select the Compute Nodes
+Then, select the OpenStack( Orchestration) node 
+
+Step 5: Select the Compute Nodes . For each Compute Node, provide the GW if it is different from the GW that was provided as part of the global parameters. 
 
 Step 6: Select the Contrail Service Node 
 
@@ -143,7 +147,6 @@ Step 7:  Verify the Summary of your cluster configuration and click provision .
 
 
 *******************************************************************************
-
 
 
 
