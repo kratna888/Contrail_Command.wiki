@@ -53,6 +53,14 @@ Step1: Add Physical Servers
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Add_Servers.png)
 
+Adding servers can be done by two ways 
+
+1.  Add server one by one 
+2. Upload a csv file which contains the each server details. This CSV file shall conforms to the format Contrail-Command. 
+
+To add servers one by one , Contrail-Command expects few mandatory parameters. 
+
+ 
 Use Bulk Import option for large deployments - Bulk Import option takes a csv file input. Sample csv file for physical servers is provided below. You must have the "header" line as the first line in the csv file.  You need to change the IP address and interface names to match each Contrail cluster node's setting.
 
 NOTE: the demo topology above only has 1 Compute node, 5c10s12. If you are deploying additional Compute nodes, you need to include them in the csv file.
@@ -254,4 +262,3 @@ name: nodejs Public URL: https://10.87.74.69:8143   <-- Contrail-Controller IP
 Workaround 2 :  For bug https://bugs.launchpad.net/juniperopenstack/+bug/1775129
 
 restart the container - contrail_command
-
