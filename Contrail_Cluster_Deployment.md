@@ -18,6 +18,11 @@ Compute nodes  - depends on the workloads
 
 Step b: Ping Test. 
 
+Acronyms 
+
+CC - Contrail-Command 
+
+
 There are various roles in a Cluster Deployment:
  
 a) Contrail-Controller Node
@@ -30,17 +35,6 @@ d) Compute Node
 
 All Servers used in the cluster (as Contrail-Controller Node, Openstack Node, Compute Node, CSN Node) should be able to ping each other via mgmt interface as well as data interface. 
 
-For instance: 
-
-1. Ping from Contrail-Controller to OpenStack Node via mgmt & data interface. These two ping should succeed. Likewise, Ping from Contrail-Controller to Compute, CSN Nodes via mgmt & data interface should succeed. 
-
-2. Ping from OpenStack Node to Compute Node and CSN Node via mgmt and data interface should succeed. 
-
-3. Ping from Compute Node to CSN node via mgmt and data interface should succeed. 
-
-
-In addition, Contrail-Command server should be able to ping all the nodes in the cluster ( Contrail-Controller, OpenStack Node, Compute Node, CSN Node ) via mgmt interfaces. 
-
 
 Cluster Deployment Steps 
 ========================
@@ -48,6 +42,7 @@ Cluster Deployment Steps
 Sample Cluster Topology 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Screen%20Shot%202018-06-12%20at%209.31.11%20PM.png)
+
 
 Step1: Add Physical Servers 
 
@@ -58,12 +53,17 @@ Adding servers can be done by two ways
 1.  Add server one by one 
 2. Upload a csv file which contains the each server details. This CSV file shall conforms to the format Contrail-Command. 
 
-To add servers one by one , Contrail-Command expects few mandatory parameters. 
+To add servers one by one , Contrail-Command expects few mandatory parameters 
+a) Hostname 
+b) mgmt IP 
+c) mgmt Interface 
+d) MAC address 
 
- 
-Use Bulk Import option for large deployments - Bulk Import option takes a csv file input. Sample csv file for physical servers is provided below. You must have the "header" line as the first line in the csv file.  You need to change the IP address and interface names to match each Contrail cluster node's setting.
+For large deployments, use bulk import option using CSV file. Download the CSV file from CC.  Click on Bulk Import (CSV) , to download the template. 
 
 NOTE: the demo topology above only has 1 Compute node, 5c10s12. If you are deploying additional Compute nodes, you need to include them in the csv file.
+
+A sample CSV file would look like the following : 
 
 ```
 Workload Type,HostName,Management IP,Disk Partition,Network Interface,MAC address,IPMI Driver,IPMI Address,IPMI UserName,IPMI Password,Memory mb,CPU's,CPU Arch,Local gb,Capabilities,Number of Network Interfaces,Interface Name,Interface MAC Address,Interface IP,Enable PXE,Interface Name,Interface MAC Address,Interface IP,Enable PXE
@@ -82,16 +82,24 @@ Step2: Create Cluster
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Create_Cluster.png)
 
 ```
+If you are using an internal registry 
+
 Container Register = 10.84.5.81:5000
 insecure = check this box 
-Contrail Version = ocata-5.0-82
+Contrail Version = ocata-5.0-214 
 
-Default vRouter Gateway = leave this empty 
+If you are using an external registry  - hub.juniper.net 
+
+Container Register = hub.juniper.net 
+insecure = UNcheck this box 
+Contrail Version = ocata-5.0-214
+
+Default vRouter Gateway = Provide the default Gateway for the compute nodes  ( If any one of the compute has a different default GW than the one provided here, provide that GW in Compute node screen) 
 
 Encap Priority = VXLAN, MPLSoUDP, MPLSoGRE
 ```
 
- Check Advanced Options
+Click on Advanced Options
 
 ```
 CONTROL_NODES = This is the data interface of the contrail-controller
@@ -139,126 +147,3 @@ Step 7:  Verify the Summary of your cluster configuration and click provision .
 
 
 
-Workarounds:
-
-In-case the contrail-ansible-deployer fail to provision cluster the setup wizard will remain in provisioning stage waiting for the provisioning_state to change. In order to proceed further, after successful cluster provision, user has to manually send a curl request to set the provisioning_state to CREATED.
-Sample curl request below. Please update cluster resource UUID and x-auth-token to yours
-
-How to find the Cluster UUID ?
-
-```
-[root@demo-server]# pwd
-/var/tmp/contrail_cluster
-[root@demo-server]# ls
-23b27a45-c61c-46e3-aa61-858c56929c39  config
-[root@demo-server]#
-UUID = 23b27a45-c61c-46e3-aa61-858c56929c39
-```
-
-```
-curl --insecure -X PUT \
-  https://<command-container-ip>:9091/contrail-cluster/43f4388a-4d86-49fe-af0c-59e3c1bca451 \
-  -H 'Content-Type: application/json' \
-  -H 'x-auth-token: 3191f984-9738-49d8-ab78-3dc89c4b8209' \
-  -d '{
-    "contrail-cluster": {
-        "provisioning_state": "CREATED",
-        "uuid": "43f4388a-4d86-49fe-af0c-59e3c1bca451"
-    }
-}'
-```
-To get the auth-token from the local keystone, use the following sample curl request.
-
-```
-curl -i -k \
- -H "Content-Type: application/json" \
- -d '
-{ "auth": {
-   "identity": {
-     "methods": ["password"],
-     "password": {
-       "user": {
-         "name": "admin",
-         "domain": { "id": "default" },
-         "password": "contrail123"
-       }
-     }
-   },
-   "scope": {
-     "project": {
-       "name": "admin",
-       "domain": { "id": "default" }
-     }
-   }
- }
-}' \
- "https://localhost:9091/keystone/v3/auth/tokens" ; echo
-```
-
-If you cannot log into UI, delete the keystone endpoint from sql database 
-
-Logging into sql 
-
-Step 1 : log into the contrail_mysql docker 
-
-Step 2: log into the sql database 
-
-```
-root@demo-server-11:/# mysql -uroot -pcontrail123
-```
-
-```
-use contrail_test;
-
-select * from contrail_cluster;
-
-select * from endpoint;
-```
-
-```
-delete from endpoint where name='keystone';
-```
-
-Above command will delete keystone endpoint, which will let the user login to UI using local keystone.
-
-Then edit all other endpoints via ui (infrastructure/cluster Advanced Options -> Endpoints) .
-
-Finally add the keystone endpoint as well via UI
-
-
-### Log into Contrail-Command UI 
-
-### infrastructure/cluster Advanced Options -> Endpoints
-
-
-User will need to create endpoints if contrail-command did not provision cluster.
-add following endpoint from infrastructure/cluster Advanced Options -> Endpoints
-
-![](https://github.com/kratna888/OVS_Contrail/blob/master/endPoints.png) 
-
-In the above endpoints section :
-
-VIP IP = 10.87.74.110
-
-CONTRAIL-CONTROLLER IP = 10.87.74.69 
-
-name: keystone Public URL: http://10.87.74.110:5000  <-- VIP IP
-
-name: compute Public URL: http://10.87.74.110:8774    <-- VIP IP
-
-name: baremetal Public URL: http://10.87.74.110:6385  <-- VIP IP 
-
-name: glance Public URL: http://10.87.74.110:9292     <-- VIP IP 
-
-name: swift Public URL: http://10.87.74.110:8080      <-- VIP IP 
-
-name: config Public URL: http://10.87.74.69:8082   <-- Contrail-Controller IP
-
-name: telemetry Public URL: http://10.87.74.69:8081  <-- Contrail-Controller IP
-
-name: nodejs Public URL: https://10.87.74.69:8143   <-- Contrail-Controller IP
-
-
-Workaround 2 :  For bug https://bugs.launchpad.net/juniperopenstack/+bug/1775129
-
-restart the container - contrail_command
