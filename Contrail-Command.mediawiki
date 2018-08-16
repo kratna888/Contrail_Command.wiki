@@ -22,7 +22,7 @@ yum -y install ansible-2.4.2.0
 
 Step 2: The Contrail-Command server comprised two docker containers : Contrail-Command and sql containers. These containers images are hosted on hub.juniper.net. To download these containers , customer must request for username/password from appropriate Juniper channel. ( AI - Vineet Gupta /Richard Hendricks ) 
 
-[ The containers will be posted on hub.juniper.net ] , external customers need to get the username /password 
+The containers will be posted on hub.juniper.net.  External customers need to get the username /password from appropriate channels 
 
 If it's internal - then do a git clone of the below mentioned link 
 
@@ -57,6 +57,8 @@ Use the same username password that was provided in Step3.
 
 default login: admin
 password: contrail123
+
+The UI for Contrail-Command will be shows as below: 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Contrail-Command.png)
 
