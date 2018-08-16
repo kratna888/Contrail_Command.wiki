@@ -2,14 +2,7 @@
 
 Below is a list of prerequisites that needs to be taken care of prior to the deployment 
 
-Step a) Compute node kernel version should be - kernel-3.10.0-862.3.2.el7.x86_64; Else kernel upgrade is required. 
-
-Verify kernel version 
-```
-uname -r
-```
-
-step a+ : Resource Request
+step a : Resource Request
 
 Contrail Controller - 8 vcpu , 64G memory , 300 G storage 
 Openstack Controller - 4 vCPU , 32G Memory , 100G Storage 
@@ -130,6 +123,10 @@ Kolla Globals :
 
 Ironic_enable = Yes 
 
+Compute node kernel version should be - kernel-3.10.0-862.3.2.el7.x86_64; Else kernel upgrade is required. as part of Kolla Globals provide a key-value pair 
+
+upgrade_kernel = yes 
+
 Then, select the OpenStack( Orchestration) node 
 
 Step 5: Select the Compute Nodes . For each Compute Node, provide the GW if it is different from the GW that was provided as part of the global parameters. 
@@ -147,6 +144,5 @@ Step 7:  Verify the Summary of your cluster configuration and click provision .
 
 
 *******************************************************************************
-
 
 
