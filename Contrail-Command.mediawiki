@@ -60,9 +60,3 @@ password: contrail123
 
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Contrail-Command.png)
-
-
-
-****************************************************************************
-
-
