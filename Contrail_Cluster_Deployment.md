@@ -2,24 +2,9 @@
 
 Below is a list of prerequisites that needs to be taken care of prior to the deployment 
 
-Step a) Compute node kernel version should be - kernel-3.10.0-862.3.2.el7.x86_64; Else kernel upgrade is required. Below are the steps to upgrade the kernel. 
+Step a) Compute node kernel version should be - kernel-3.10.0-862.3.2.el7.x86_64; Else kernel upgrade is required. 
 
-Step a1) Download the rpm package 
-```
-wget http://mirror.centos.org/centos/7/updates/x86_64/Packages/kernel-3.10.0-862.3.2.el7.x86_64.rpm
-```
-
-Step a2) Install kernel 
-``` 
-yum install kernel-3.10.0-862.3.2.el7.x86_64.rpm
-```
-
-Step a3) reboot the node 
-
-Reboot the compute node 
-
-Step a4) Verify kernel version 
-
+Verify kernel version 
 ```
 uname -r
 ```
@@ -55,17 +40,6 @@ For instance:
 
 
 In addition, Contrail-Command server should be able to ping all the nodes in the cluster ( Contrail-Controller, OpenStack Node, Compute Node, CSN Node ) via mgmt interfaces. 
-
-
-Step C: NTP should be running on all servers and it should be synced .
-
-```
-ntpstat
-
-synchronised to NTP server (10.84.5.100) at stratum 3 
-   time correct to within 106 ms
-   polling server every 128 s
-```
 
 
 Cluster Deployment Steps 
