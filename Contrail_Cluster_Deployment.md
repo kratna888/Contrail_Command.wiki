@@ -112,12 +112,10 @@ Step 4: Select the orchestration node; check the advanced option
 
 ![](https://github.com/kratna888/OVS_Contrail/blob/master/Orchestration.png)
 ```
-Control & Data network internal VIP = Management Network Virtual IP address  <--- this is your internal VIP = external 
-```
-
 Internal VIP - VIP for the data network 
 
-External ( and Control)  VIP - VIP for mgmt interface 
+External ( mgmt and Control)  VIP - VIP for mgmt interface 
+```
 
 Click on Advance Options if you need customize your deployment. For instance, if ironic is not needed and if you are not going to use Life Cycle Management in CC. Then you need not deploy Ironic . In CC , it is handle by a key-value pair .
 
