@@ -16,7 +16,8 @@ CC - Contrail-Command
 
 ### prerequisites 
 
-Ping Test
+Ping Test for all Nodes shall pass. 
+
 There are various roles in a Cluster Deployment:
  
 a) Contrail-Controller Node
