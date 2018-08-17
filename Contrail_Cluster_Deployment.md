@@ -114,7 +114,7 @@ Step 4: Select the orchestration node; check the advanced option
 ```
 Internal VIP - VIP for the data network 
 
-External ( mgmt and Control)  VIP - VIP for mgmt interface 
+External ( mgmt )  VIP - VIP for mgmt interface 
 ```
 
 Click on Advance Options if you need customize your deployment. For instance, if ironic is not needed and if you are not going to use Life Cycle Management in CC. Then you need not deploy Ironic . In CC , it is handle by a key-value pair .
