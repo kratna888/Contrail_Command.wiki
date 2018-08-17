@@ -110,7 +110,8 @@ Step 3: Select the contrail-control node
 
 Step 4: Select the orchestration node; check the advanced option 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/Orchestration.png)
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Add_Compute.png)
+
 ```
 Internal VIP - VIP for the data network 
 
@@ -133,7 +134,7 @@ Then, select the OpenStack( Orchestration) node
 
 Step 5: Select the Compute Nodes . For each Compute Node, provide the GW if it is different from the GW that was provided as part of the global parameters. 
 
-![](https://github.com/kratna888/OVS_Contrail/blob/master/Add_Compute.png)
+
 
 Step 6: Select the Contrail Service Node 
 
