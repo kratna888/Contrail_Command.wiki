@@ -100,6 +100,10 @@ Once the IPs are assigned for these devices, ZTP will ssh to the devices and onb
 
 Role assignments - There are two roles in underlay - Leaf & Spine and there are 3 roles assignments in overlay CRB Access, CRB Gateway, DC Gateway 
 
+CRB Access - Centrally Routing and Bridging 
+CRB Gateway - Centrally Routing and Bridging Gateway 
+DC Gateway - Data Center Gateway 
+
 The roles depends on the type of qfx device. For instance, if the qfx device is 5100 - then it can only be leaf and CRB Access. 
 
 Below is the role assignment screen 
